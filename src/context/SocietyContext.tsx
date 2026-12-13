@@ -28,7 +28,7 @@ import {
   INITIAL_WINGS,
 } from '../data/seedData';
 
-const STORAGE_KEY = 'eblite_society_state_v1';
+const STORAGE_KEY = 'eblite_society_state_v2';
 
 interface PersistedState {
   session: CurrentSession;
@@ -118,14 +118,14 @@ const defaultPersistedState: PersistedState = {
   spotOptions: INITIAL_SPOT_OPTIONS,
   mySpotVoteIndex: 0,
   studyResources: INITIAL_STUDY_RESOURCES,
-  budgetFunds: 60500,
-  budgetExpense: 18000,
-  budgetSaving: 42500,
+  budgetFunds: 0,
+  budgetExpense: 0,
+  budgetSaving: 0,
   budgetLedger: INITIAL_BUDGET_LEDGER,
   supervisorRemark: INITIAL_BUDGET_REMARK,
   homeSpotlightDismissed: false,
   quickRoleAssigned: false,
-  budgetPreviewRole: 'president',
+  budgetPreviewRole: 'student',
 };
 
 function loadInitialState(): PersistedState {
@@ -137,12 +137,12 @@ function loadInitialState(): PersistedState {
       ...defaultPersistedState,
       ...parsed,
       session: parsed.session ?? defaultPersistedState.session,
-      members: Array.isArray(parsed.members) && parsed.members.length ? parsed.members : defaultPersistedState.members,
-      wings: Array.isArray(parsed.wings) && parsed.wings.length ? parsed.wings : defaultPersistedState.wings,
+      members: Array.isArray(parsed.members) ? parsed.members : defaultPersistedState.members,
+      wings: Array.isArray(parsed.wings) ? parsed.wings : defaultPersistedState.wings,
       events: Array.isArray(parsed.events) && parsed.events.length ? parsed.events : defaultPersistedState.events,
-      memories: Array.isArray(parsed.memories) && parsed.memories.length ? parsed.memories : defaultPersistedState.memories,
+      memories: Array.isArray(parsed.memories) ? parsed.memories : defaultPersistedState.memories,
       spotOptions: Array.isArray(parsed.spotOptions) && parsed.spotOptions.length ? parsed.spotOptions : defaultPersistedState.spotOptions,
-      studyResources: Array.isArray(parsed.studyResources) && parsed.studyResources.length ? parsed.studyResources : defaultPersistedState.studyResources,
+      studyResources: Array.isArray(parsed.studyResources) ? parsed.studyResources : defaultPersistedState.studyResources,
       budgetLedger: Array.isArray(parsed.budgetLedger) ? parsed.budgetLedger : defaultPersistedState.budgetLedger,
     };
   } catch {
@@ -154,7 +154,9 @@ const SocietyContext = createContext<SocietyContextValue | null>(null);
 
 export function SocietyProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<PersistedState>(loadInitialState);
-  const [activeScreen, setActiveScreen] = useState<ScreenId>('home');
+  const [activeScreen, setActiveScreen] = useState<ScreenId>(() =>
+    loadInitialState().session.memberId ? 'home' : 'auth'
+  );
   const [toast, setToast] = useState<ToastState | null>(null);
   const toastTimerRef = useRef<number | null>(null);
 
@@ -242,21 +244,15 @@ export function SocietyProvider({ children }: { children: React.ReactNode }) {
       return;
     }
 
-    const fallbackName =
-      role === 'supervisor'
-        ? 'Dr. Kamran Rashid'
-        : role === 'president'
-        ? 'Hamza Tariq'
-        : role === 'vp'
-        ? 'Zainab Mir'
-        : identifier.trim() || 'Hamza Tariq';
+    const fallbackName = identifier.trim() || roleLabelMap[role];
 
     setState((prev) => ({
       ...prev,
       session: {
         ...prev.session,
+        memberId: `m-${Date.now()}`,
         name: fallbackName,
-        roll: identifier.trim() || prev.session.roll,
+        roll: identifier.trim() || '2025-EE-001',
         roleType: role,
         roleLabel: roleLabelMap[role],
       },
@@ -281,7 +277,7 @@ export function SocietyProvider({ children }: { children: React.ReactNode }) {
     };
     const roleLabel = roleLabelMap[params.role];
     const cleanName = params.name.trim() || 'New Member';
-    const cleanRoll = params.role === 'supervisor' ? 'FACULTY' : params.roll.trim() || '2024-EE-018';
+    const cleanRoll = params.role === 'supervisor' ? 'FACULTY' : params.roll.trim() || '2025-EE-001';
     const variants: Array<'primary' | 'secondary' | 'tertiary'> = ['secondary', 'tertiary', 'primary'];
 
     const newMember: Member = {
@@ -318,28 +314,21 @@ export function SocietyProvider({ children }: { children: React.ReactNode }) {
   };
 
   const logoutUser = () => {
+    setState((prev) => ({
+      ...prev,
+      session: INITIAL_SESSION,
+    }));
     showToast('Logged out · Returning to Sign In...');
     setActiveScreen('auth');
   };
 
   const deleteCurrentAccount = () => {
     setState((prev) => {
-      const remaining = prev.members.filter((m) => m.roll !== prev.session.roll);
-      const nextMembers = remaining.length > 0 ? remaining : INITIAL_MEMBERS;
-      const fallback = nextMembers[0];
+      const remaining = prev.members.filter((m) => m.id !== prev.session.memberId);
       return {
         ...prev,
-        members: nextMembers,
-        session: {
-          memberId: fallback.id,
-          name: fallback.name,
-          roll: fallback.roll,
-          dept: fallback.dept,
-          roleType: 'student',
-          roleLabel: fallback.role,
-          points: fallback.points,
-          avatarUrl: fallback.avatarUrl,
-        },
+        members: remaining,
+        session: INITIAL_SESSION,
       };
     });
     showToast('Account deleted · Returning to Auth Portal');
@@ -388,11 +377,8 @@ export function SocietyProvider({ children }: { children: React.ReactNode }) {
     setState((prev) => ({
       ...prev,
       quickRoleAssigned: true,
-      members: prev.members.map((m) =>
-        m.name === 'Ayesha Tariq' ? { ...m, role: 'BMET Lab Coordinator' } : m
-      ),
     }));
-    showToast('Ayesha Tariq assigned as BMET Lab Coordinator');
+    showToast('Quick role assignment updated');
   };
 
   const assignOfficeRole = (memberName: string, office: string) => {
@@ -401,8 +387,21 @@ export function SocietyProvider({ children }: { children: React.ReactNode }) {
       members: prev.members.map((m) =>
         m.name === memberName ? { ...m, role: office } : m
       ),
-      quickRoleAssigned:
-        memberName === 'Ayesha Tariq' ? true : prev.quickRoleAssigned,
+      session:
+        prev.session.name === memberName
+          ? {
+              ...prev.session,
+              roleLabel: office,
+              roleType:
+                office === 'President'
+                  ? 'president'
+                  : office === 'Vice President'
+                  ? 'vp'
+                  : office === 'Supervisor'
+                  ? 'supervisor'
+                  : 'student',
+            }
+          : prev.session,
     }));
     showToast(`${memberName} assigned as ${office}`);
   };
@@ -447,7 +446,7 @@ export function SocietyProvider({ children }: { children: React.ReactNode }) {
             ? {
                 ...ev,
                 checkedIn: true,
-                checkedInCount: Math.min(prev.members.length, (ev.checkedInCount ?? 4) + 1),
+                checkedInCount: Math.min(prev.members.length, (ev.checkedInCount ?? 0) + 1),
                 totalEligibleCount: prev.members.length,
               }
             : ev
