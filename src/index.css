@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  /* Stitch EBLITE Society Palette Tokens */
+  --color-canvas-grey: #E5E7EB;
+  --color-vibrant-yellow: #FACC15;
+  --color-active-amber: #EAB308;
+  --color-soft-yellow: #FEF9C3;
+  --color-lavender-soft: #EDE9FE;
+  --color-lavender-accent: #DDD6FE;
+  --color-peach-soft: #FFEDD5;
+  --color-peach-accent: #FDBA74;
+
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #410002;
+
+  --color-primary: #FACC15;
+  --color-on-primary: #231B00;
+  --color-primary-container: #FEF9C3;
+  --color-on-primary-container: #3C2F00;
+
+  --color-secondary: #EDE9FE;
+  --color-on-secondary: #1B1735;
+  --color-secondary-container: #DDD6FE;
+  --color-on-secondary-container: #302C4B;
+
+  --color-tertiary: #FFEDD5;
+  --color-on-tertiary: #2C1600;
+  --color-tertiary-container: #FDBA74;
+  --color-on-tertiary-container: #492900;
+
+  --color-surface: #E5E7EB;
+  --color-on-surface: #191C1F;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #EFF1F5;
+  --color-surface-container: #E0E2E6;
+  --color-surface-container-high: #C4C7CA;
+  --color-on-surface-variant: #44474A;
+  --color-outline: #74777B;
+  --color-outline-variant: #C4C7CA;
+  --color-inverse-surface: #191C1F;
+  --color-inverse-on-surface: #EFF1F5;
+
+  /* Typography */
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  /* Spacing Gutters */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-page-margin: 16px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+  }
+}
+
+@keyframes ecgPulse {
+  0% {
+    stroke-dashoffset: 120;
+  }
+  50% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -120;
+  }
+}
+
+@keyframes nodeGlow {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes springIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.01) translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.ecg-trace {
+  stroke-dasharray: 120;
+  animation: ecgPulse 2.4s linear infinite;
+}
+
+.circuit-node {
+  animation: nodeGlow 1.8s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-fade-up {
+  animation: fadeUp 320ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.animate-spring-in {
+  animation: springIn 260ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ecg-trace,
+  .circuit-node,
+  .animate-fade-up,
+  .animate-spring-in {
+    animation: none !important;
+  }
+}

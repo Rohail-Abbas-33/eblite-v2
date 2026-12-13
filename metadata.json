@@ -1,0 +1,8 @@
+{
+  "name": "EBLITE Society",
+  "description": "UAJK EE & BMET Joint Society Portal for Digital Member IDs, QR Check-Ins, Member Directory, Study Vault, and Budget Governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

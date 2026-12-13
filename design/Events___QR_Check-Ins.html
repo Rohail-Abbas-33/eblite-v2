@@ -1,0 +1,975 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EBLITE Society — Events &amp; QR Check-Ins</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f11dded9d81d99cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-grey': '#E5E7EB',
+        'vibrant-yellow': '#FACC15',
+        'active-amber': '#EAB308',
+        'soft-yellow': '#FEF9C3',
+        'lavender-soft': '#EDE9FE',
+        'lavender-accent': '#DDD6FE',
+        'peach-soft': '#FFEDD5',
+        'peach-accent': '#FDBA74',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'primary': '#FACC15',
+        'on-primary': '#231B00',
+        'primary-container': '#FEF9C3',
+        'on-primary-container': '#3C2F00',
+        'secondary': '#EDE9FE',
+        'on-secondary': '#1B1735',
+        'secondary-container': '#DDD6FE',
+        'on-secondary-container': '#302C4B',
+        'tertiary': '#FFEDD5',
+        'on-tertiary': '#2C1600',
+        'tertiary-container': '#FDBA74',
+        'on-tertiary-container': '#492900',
+        'surface': '#E5E7EB',
+        'on-surface': '#191C1F',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF1F5',
+        'surface-container': '#E0E2E6',
+        'surface-container-high': '#C4C7CA',
+        'on-surface-variant': '#44474A',
+        'outline': '#74777B',
+        'outline-variant': '#C4C7CA',
+        'inverse-surface': '#191C1F',
+        'inverse-on-surface': '#EFF1F5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes ecgPulse { 0% { stroke-dashoffset: 120; } 50% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -120; } }
+    @keyframes nodeGlow { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.12); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes springIn { 0% { opacity: 0; transform: scale(0.94) translateY(8px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+    .ecg-trace { stroke-dasharray: 120; animation: ecgPulse 2.4s linear infinite; }
+    .circuit-node { animation: nodeGlow 1.8s ease-in-out infinite; }
+    .animate-fade-up { animation: fadeUp 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+    dialog[open] { animation: springIn 260ms cubic-bezier(0.2, 0, 0, 1) both; }
+    @media (prefers-reduced-motion: reduce) { .ecg-trace, .circuit-node, .animate-fade-up, dialog[open] { animation: none; } }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col">
+
+    <!-- Shared App Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-lg bg-inverse-surface text-inverse-on-surface rounded-b-xl flex flex-col gap-gutter-md shadow-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-lg bg-surface-container-lowest/10 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 48 48" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M25 8L17 22H24L21 34L31 19H24L25 8Z" fill="#FACC15" fill-opacity="0.25" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"></path>
+              <path class="ecg-trace" d="M6 28H14L17 21L21 35L25 18L29 30L32 26H42" stroke="#DDD6FE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle class="circuit-node" cx="10" cy="12" r="2.2" fill="#FACC15" style="transform-box: fill-box; transform-origin: center;"></circle>
+              <circle class="circuit-node" cx="38" cy="36" r="2.2" fill="#FDBA74" style="transform-box: fill-box; transform-origin: center; animation-delay: 0.9s;"></circle>
+            </svg>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-inverse-on-surface">EBLITE SOCIETY</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-primary">UAJK · EE &amp; BMET</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" onclick="document.getElementById(&#39;event-qr-modal&#39;).showModal()" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span>My Pass</span>
+          </button>
+          <a href="../auth/AuthPortal.html" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">President</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg pb-28 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md">Events &amp; Banners</h1>
+        <button type="button" onclick="openCreateEventModal()" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span>New Event</span>
+        </button>
+      </div>
+
+      <!-- Status Filter Chips: All / Live / Upcoming / Pending / Completed -->
+      <div class="flex flex-wrap items-center gap-gutter-xs">
+        <button type="button" onclick="filterEvents(&#39;all&#39;)" id="ev-filter-all" class="ev-filter px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">All (4)</button>
+        <button type="button" onclick="filterEvents(&#39;live&#39;)" id="ev-filter-live" class="ev-filter px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container border border-primary font-label text-label-md">Live</button>
+        <button type="button" onclick="filterEvents(&#39;upcoming&#39;)" id="ev-filter-upcoming" class="ev-filter px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary border border-secondary-container font-label text-label-md">Upcoming</button>
+        <button type="button" onclick="filterEvents(&#39;pending&#39;)" id="ev-filter-pending" class="ev-filter px-gutter-md py-gutter-xs rounded-full bg-tertiary text-on-tertiary border border-tertiary-container font-label text-label-md">Pending</button>
+        <button type="button" onclick="filterEvents(&#39;completed&#39;)" id="ev-filter-completed" class="ev-filter px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md">Completed</button>
+      </div>
+
+      <!-- Featured Live Event Card (Soft Yellow) -->
+      <article data-status="live" data-title="Robotics &amp; ECG Lab Expo" data-location="UAJK Main Hall" data-spot="Auditorium Stage" data-guest="Prof. Dr. Tariq Mahmood (Dean Engg.)" data-start="2:00 PM" data-end="5:30 PM" data-arrival="2:15 PM" data-pts="20" class="event-card bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-sm animate-fade-up">
+        <!-- Live Timer Bar at Top of Event -->
+        <div class="bg-inverse-surface text-inverse-on-surface rounded-lg px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-xs">
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">timer</span>
+            <span>LIVE NOW</span>
+          </span>
+          <span class="ev-live-timer font-mono text-mono-md tabular-nums text-inverse-on-surface" data-mode="live" data-elapsed="4462" data-left="8138">01:14:22 Elapsed · 02:15:38 Left</span>
+        </div>
+
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">Live Check-In</span>
+            <h2 data-design-text-token="title-lg" class="ev-title font-title text-title-lg mt-gutter-xs">Robotics &amp; ECG Lab Expo</h2>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" onclick="openEditEventModal(this.closest(&#39;.event-card&#39;))" aria-label="Edit event" class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface border border-primary flex items-center justify-center active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+            </button>
+            <span class="ev-pts px-gutter-sm py-gutter-xs rounded-full bg-inverse-surface text-primary font-mono text-mono-md tabular-nums">+20 pts</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-xs bg-surface-container-lowest/70 rounded-lg p-gutter-sm border border-primary/30 text-on-surface">
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Location</span>
+            <p class="ev-location font-label text-label-md">UAJK Main Hall</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Spot</span>
+            <p class="ev-spot font-label text-label-md">Auditorium Stage</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Start · End Time</span>
+            <p class="ev-time font-mono text-mono-md tabular-nums">2:00 PM – 5:30 PM</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Guest Arrival</span>
+            <p class="ev-arrival font-mono text-mono-md tabular-nums">2:15 PM</p>
+          </div>
+          <div class="col-span-2 pt-gutter-xs border-t border-outline-variant/50">
+            <span class="font-label text-label-md text-on-surface-variant">Chief Guest: </span>
+            <span class="ev-guest font-label text-label-md">Prof. Dr. Tariq Mahmood (Dean Engg.)</span>
+          </div>
+        </div>
+        <!-- Inline Event Banner Strip -->
+        <div class="bg-surface-container-lowest rounded-lg px-gutter-sm py-gutter-xs border border-primary/40 flex items-center justify-between gap-gutter-xs text-on-surface">
+          <div class="flex items-center gap-gutter-xs min-w-0">
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">image</span>
+            <span class="font-label text-label-md truncate">Expo Poster Banner</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" onclick="document.getElementById(&#39;banner-upload-modal&#39;).showModal()" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low font-label text-label-md">Upload</button>
+            <button type="button" onclick="checkInEvent(&#39;Downloading Expo Poster Banner...&#39;, 0)" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">Download</button>
+          </div>
+        </div>
+        <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs">
+          <span id="live-checkin-count" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">4 / 5</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="openEventPassModal(this.closest(&#39;.event-card&#39;))" class="px-gutter-sm py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-primary font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+              <span>Pass</span>
+            </button>
+            <button type="button" onclick="checkInEvent(&#39;Robotics &amp; ECG Lab Expo&#39;, 20, this)" class="px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md shadow-sm active:scale-95 transition-transform">Check In (+20 pts)</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Upcoming Event with Registration (Lavender) -->
+      <article data-status="upcoming" data-title="PCB Fabrication Workshop" data-location="EE Block" data-spot="Lab 1 Bay A" data-guest="Engr. Bilal Khan (Senior Lab Engr.)" data-start="11:00 AM" data-end="2:00 PM" data-arrival="11:15 AM" data-pts="15" class="event-card bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+        <div class="bg-inverse-surface text-inverse-on-surface rounded-lg px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-xs">
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+            <span>STARTS IN</span>
+          </span>
+          <span class="ev-live-timer font-mono text-mono-md tabular-nums text-inverse-on-surface" data-mode="countdown" data-left="412930">4d 18:42:10</span>
+        </div>
+
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">Upcoming · Open Reg</span>
+            <h2 data-design-text-token="title-md" class="ev-title font-title text-title-md mt-gutter-xs">PCB Fabrication Workshop</h2>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" onclick="openEditEventModal(this.closest(&#39;.event-card&#39;))" aria-label="Edit event" class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface border border-secondary-container flex items-center justify-center active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+            </button>
+            <span class="ev-pts px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums">+15 pts</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-xs bg-surface-container-lowest/80 rounded-lg p-gutter-sm border border-secondary-container text-on-surface">
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Location</span>
+            <p class="ev-location font-label text-label-md">EE Block</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Spot</span>
+            <p class="ev-spot font-label text-label-md">Lab 1 Bay A</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Start · End Time</span>
+            <p class="ev-time font-mono text-mono-md tabular-nums">11:00 AM – 2:00 PM</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Guest Arrival</span>
+            <p class="ev-arrival font-mono text-mono-md tabular-nums">11:15 AM</p>
+          </div>
+          <div class="col-span-2 pt-gutter-xs border-t border-outline-variant/50">
+            <span class="font-label text-label-md text-on-surface-variant">Chief Guest: </span>
+            <span class="ev-guest font-label text-label-md">Engr. Bilal Khan (Senior Lab Engr.)</span>
+          </div>
+        </div>
+        <div class="bg-surface-container-lowest rounded-lg px-gutter-sm py-gutter-xs border border-secondary-container flex items-center justify-between gap-gutter-xs text-on-surface">
+          <div class="flex items-center gap-gutter-xs min-w-0">
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">image</span>
+            <span class="font-label text-label-md truncate">PCB Workshop Banner</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" onclick="document.getElementById(&#39;banner-upload-modal&#39;).showModal()" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low font-label text-label-md">Upload</button>
+            <button type="button" onclick="checkInEvent(&#39;Downloading PCB Workshop Banner...&#39;, 0)" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">Download</button>
+          </div>
+        </div>
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <button type="button" onclick="openEventPassModal(this.closest(&#39;.event-card&#39;))" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-secondary-container font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span>Event Pass</span>
+          </button>
+          <button type="button" onclick="checkInEvent(&#39;Registered for PCB Workshop&#39;, 15, this)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md shrink-0 active:scale-95 transition-transform">Register</button>
+        </div>
+      </article>
+
+      <!-- Pending Event + Interactive 2-Part Event Poll (Soft Peach) -->
+      <article data-status="pending" data-title="EBLITE Sports &amp; Tech Gala" data-location="Chella Ground" data-spot="Pitch Side" data-guest="Dr. Kamran Rashid (Supervisor)" data-start="9:30 AM" data-end="4:00 PM" data-arrival="10:00 AM" data-pts="15" class="event-card bg-tertiary text-on-tertiary border border-tertiary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+        <div class="bg-inverse-surface text-inverse-on-surface rounded-lg px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-xs">
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">how_to_vote</span>
+            <span>STARTS IN</span>
+          </span>
+          <span class="ev-live-timer font-mono text-mono-md tabular-nums text-inverse-on-surface" data-mode="countdown" data-left="713700">8d 06:15:00</span>
+        </div>
+
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md">Pending · Member Poll</span>
+            <h2 data-design-text-token="title-md" class="ev-title font-title text-title-md mt-gutter-xs">EBLITE Sports &amp; Tech Gala</h2>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" onclick="openEditEventModal(this.closest(&#39;.event-card&#39;))" aria-label="Edit event" class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface border border-tertiary-container flex items-center justify-center active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+            </button>
+            <span class="ev-pts px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-mono text-mono-md tabular-nums">+15 pts</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-xs bg-surface-container-lowest/80 rounded-lg p-gutter-sm border border-tertiary-container text-on-surface">
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Location</span>
+            <p class="ev-location font-label text-label-md">Chella Ground</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Spot</span>
+            <p class="ev-spot font-label text-label-md">Pitch Side</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Start · End Time</span>
+            <p class="ev-time font-mono text-mono-md tabular-nums">9:30 AM – 4:00 PM</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Guest Arrival</span>
+            <p class="ev-arrival font-mono text-mono-md tabular-nums">10:00 AM</p>
+          </div>
+          <div class="col-span-2 pt-gutter-xs border-t border-outline-variant/50">
+            <span class="font-label text-label-md text-on-surface-variant">Chief Guest: </span>
+            <span class="ev-guest font-label text-label-md">Dr. Kamran Rashid (Supervisor)</span>
+          </div>
+        </div>
+
+        <!-- Poll Part A: Should we hold this event? -->
+        <div class="bg-surface-container-lowest rounded-lg p-gutter-sm border border-tertiary-container flex flex-col gap-gutter-xs text-on-surface">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span class="font-label text-label-md">Poll 1: Should we hold this event?</span>
+            <span id="hold-poll-total" class="font-mono text-mono-md text-on-surface-variant tabular-nums">236 votes</span>
+          </div>
+          <button type="button" onclick="voteHoldEvent(&#39;yes&#39;)" id="hold-btn-yes" class="hold-poll-btn w-full rounded-md border border-primary bg-primary-container/60 p-gutter-xs text-left flex flex-col gap-gutter-xs active:scale-95 transition-transform">
+            <div class="flex items-center justify-between font-label text-label-md">
+              <span>Yes — Hold Event</span>
+              <span id="hold-pct-yes" class="font-mono text-mono-md tabular-nums">184 (78%)</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-surface-container-low overflow-hidden">
+              <div id="hold-bar-yes" class="h-full bg-primary rounded-full" style="width: 78%;"></div>
+            </div>
+          </button>
+          <button type="button" onclick="voteHoldEvent(&#39;maybe&#39;)" id="hold-btn-maybe" class="hold-poll-btn w-full rounded-md border border-outline-variant bg-surface-container-low p-gutter-xs text-left flex flex-col gap-gutter-xs active:scale-95 transition-transform">
+            <div class="flex items-center justify-between font-label text-label-md">
+              <span>Maybe / Change Plan</span>
+              <span id="hold-pct-maybe" class="font-mono text-mono-md tabular-nums">36 (15%)</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+              <div id="hold-bar-maybe" class="h-full bg-secondary-container rounded-full" style="width: 15%;"></div>
+            </div>
+          </button>
+          <button type="button" onclick="voteHoldEvent(&#39;no&#39;)" id="hold-btn-no" class="hold-poll-btn w-full rounded-md border border-outline-variant bg-surface-container-low p-gutter-xs text-left flex flex-col gap-gutter-xs active:scale-95 transition-transform">
+            <div class="flex items-center justify-between font-label text-label-md">
+              <span>No / Postpone</span>
+              <span id="hold-pct-no" class="font-mono text-mono-md tabular-nums">16 (7%)</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+              <div id="hold-bar-no" class="h-full bg-tertiary-container rounded-full" style="width: 7%;"></div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Poll Part B: Where should we hold it? (Location & Spot Poll) -->
+        <div class="bg-surface-container-lowest rounded-lg p-gutter-sm border border-tertiary-container flex flex-col gap-gutter-xs text-on-surface">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span class="font-label text-label-md">Poll 2: Where should we hold it?</span>
+            <span id="spot-poll-leader" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">Leading: Chella Ground</span>
+          </div>
+          <div id="spot-poll-list" class="flex flex-col gap-gutter-xs">
+            <button type="button" onclick="voteSpotOption(0)" class="spot-poll-btn w-full rounded-md border border-primary bg-primary-container/50 px-gutter-sm py-gutter-xs flex items-center justify-between font-label text-label-md active:scale-95 transition-transform">
+              <span>Chella Ground · Pitch Side</span>
+              <span class="spot-count font-mono text-mono-md tabular-nums" data-votes="128">128 (54%)</span>
+            </button>
+            <button type="button" onclick="voteSpotOption(1)" class="spot-poll-btn w-full rounded-md border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs flex items-center justify-between font-label text-label-md active:scale-95 transition-transform">
+              <span>UAJK Main Hall · Auditorium Stage</span>
+              <span class="spot-count font-mono text-mono-md tabular-nums" data-votes="68">68 (29%)</span>
+            </button>
+            <button type="button" onclick="voteSpotOption(2)" class="spot-poll-btn w-full rounded-md border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs flex items-center justify-between font-label text-label-md active:scale-95 transition-transform">
+              <span>EE Block · Lab 1 Bay A</span>
+              <span class="spot-count font-mono text-mono-md tabular-nums" data-votes="40">40 (17%)</span>
+            </button>
+          </div>
+          <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+            <input id="custom-spot-input" type="text" placeholder="Leader add custom location &amp; spot..." class="flex-1 rounded-full bg-surface-container-low border border-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md">
+            <button type="button" onclick="addCustomSpotOption()" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md shrink-0">+ Spot</button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="openEventPassModal(this.closest(&#39;.event-card&#39;))" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-tertiary-container font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span>Event Pass</span>
+          </button>
+          <button type="button" onclick="checkInEvent(&#39;Registered for Sports &amp; Tech Gala&#39;, 15, this)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md shrink-0 active:scale-95 transition-transform">Register</button>
+        </div>
+      </article>
+
+      <!-- Completed Event (Soft Peach) -->
+      <article data-status="completed" data-title="Biomedical Sensors Seminar" data-location="UAJK Main Hall" data-spot="Seminar Room 2" data-guest="Dr. Sanaullah (HOD BMET)" data-start="10:00 AM" data-end="12:30 PM" data-arrival="10:15 AM" data-pts="10" class="event-card bg-tertiary text-on-tertiary border border-tertiary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+        <div class="bg-inverse-surface text-inverse-on-surface rounded-lg px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-xs">
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+            <span>COMPLETED</span>
+          </span>
+          <span class="font-mono text-mono-md tabular-nums text-inverse-on-surface">Dec 04 · 2h 30m</span>
+        </div>
+
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md">Completed</span>
+            <h2 data-design-text-token="title-md" class="ev-title font-title text-title-md mt-gutter-xs">Biomedical Sensors Seminar</h2>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" onclick="openEditEventModal(this.closest(&#39;.event-card&#39;))" aria-label="Edit event" class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface border border-tertiary-container flex items-center justify-center active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+            </button>
+            <span class="ev-pts px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-mono text-mono-md tabular-nums">+10 pts</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-xs bg-surface-container-lowest/80 rounded-lg p-gutter-sm border border-tertiary-container text-on-surface">
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Location</span>
+            <p class="ev-location font-label text-label-md">UAJK Main Hall</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Spot</span>
+            <p class="ev-spot font-label text-label-md">Seminar Room 2</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Start · End Time</span>
+            <p class="ev-time font-mono text-mono-md tabular-nums">10:00 AM – 12:30 PM</p>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-on-surface-variant">Guest Arrival</span>
+            <p class="ev-arrival font-mono text-mono-md tabular-nums">10:15 AM</p>
+          </div>
+          <div class="col-span-2 pt-gutter-xs border-t border-outline-variant/50">
+            <span class="font-label text-label-md text-on-surface-variant">Chief Guest: </span>
+            <span class="ev-guest font-label text-label-md">Dr. Sanaullah (HOD BMET)</span>
+          </div>
+        </div>
+        <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="openEventPassModal(this.closest(&#39;.event-card&#39;))" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-tertiary-container font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span>Event Pass</span>
+          </button>
+          <button type="button" onclick="checkInEvent(&#39;Downloading BMET Seminar Banner...&#39;, 0)" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span>Banner</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Event Memories & Photo Gallery (Photos Upload + External URLs + Direct Download) -->
+      <section aria-label="Event Memories and Photo Gallery" class="bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Event Memories &amp; Photos</h2>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Upload event photos, banners &amp; memories</p>
+          </div>
+          <button type="button" onclick="document.getElementById(&#39;banner-upload-modal&#39;).showModal()" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_a_photo</span>
+            <span>+ Photo</span>
+          </button>
+        </div>
+        <div id="banners-grid" class="grid grid-cols-1 gap-gutter-sm">
+          <div class="p-gutter-sm rounded-lg bg-surface-container-lowest border border-secondary-container flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <div class="w-11 h-11 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_library</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-label text-label-md text-on-surface">Expo Poster Banner</p>
+                <p class="font-mono text-mono-md text-on-surface-variant truncate">drive.google.com/eblite-expo</p>
+              </div>
+            </div>
+            <button type="button" onclick="checkInEvent(&#39;Downloading Expo Poster Banner...&#39;, 0)" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs shrink-0 active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span>Download</span>
+            </button>
+          </div>
+          <div class="p-gutter-sm rounded-lg bg-surface-container-lowest border border-secondary-container flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <div class="w-11 h-11 rounded-lg bg-tertiary text-on-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">collections</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-label text-label-md text-on-surface">BMET Seminar Album</p>
+                <p class="font-mono text-mono-md text-on-surface-variant truncate">photos.app.goo.gl/bmet-2026</p>
+              </div>
+            </div>
+            <button type="button" onclick="checkInEvent(&#39;Downloading BMET Seminar Album...&#39;, 0)" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs shrink-0 active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span>Download</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 5-Tab Floating Bottom Dock -->
+    <nav aria-label="Primary" class="fixed bottom-4 left-4 right-4 z-40 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant shadow-xl">
+        <a href="../home/HomeDashboard.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Home</span>
+        </a>
+        <a href="../directory/MemberDirectory.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Directory</span>
+        </a>
+        <a href="../events/EventsCheckIn.html" aria-current="page" class="flex flex-col items-center justify-center py-gutter-xs rounded-full bg-primary text-on-primary">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">qr_code_scanner</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Events</span>
+        </a>
+        <a href="../study-vault/StudyVault.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_shared</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Vault</span>
+        </a>
+        <a href="../budget-id/BudgetAndId.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Budget</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- QR Modal -->
+  <dialog id="event-qr-modal" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-center justify-between mb-gutter-sm">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Event QR Pass</h2>
+        <p id="qr-ev-title" class="font-label text-label-md text-on-surface-variant">Annual Robotics &amp; ECG Expo</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;event-qr-modal&#39;).close()" aria-label="Close" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="qr-ev-meta" class="rounded-lg bg-secondary text-on-secondary border border-secondary-container p-gutter-sm mb-gutter-md font-body text-body-md">
+      UAJK Main Hall · Auditorium Stage · 2:00 PM – 5:30 PM · Chief Guest: Engr. Tariq Mahmood (Dean)
+    </div>
+    <div class="bg-primary-container border border-primary rounded-xl p-gutter-lg flex flex-col items-center gap-gutter-sm mb-gutter-md">
+      <div class="w-10 h-10 rounded-lg bg-inverse-surface flex items-center justify-center" aria-hidden="true">
+        <svg viewBox="0 0 48 48" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25 8L17 22H24L21 34L31 19H24L25 8Z" fill="#FACC15" fill-opacity="0.25" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"></path>
+          <path class="ecg-trace" d="M6 28H14L17 21L21 35L25 18L29 30L32 26H42" stroke="#DDD6FE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle class="circuit-node" cx="10" cy="12" r="2.2" fill="#FACC15" style="transform-box: fill-box; transform-origin: center;"></circle>
+          <circle cx="38" cy="14" r="2" fill="#FDBA74"></circle>
+        </svg>
+      </div>
+      <span class="material-symbols-outlined text-display-lg-mobile text-on-primary-container" aria-hidden="true">qr_code_2</span>
+      <span data-design-text-token="mono-md" class="font-mono text-mono-md">EBLITE-2024-EE-042</span>
+      <span id="qr-ev-pts" class="px-gutter-sm py-gutter-xs rounded-full bg-inverse-surface text-primary font-mono text-mono-md tabular-nums">+20 pts · Verified Entry</span>
+    </div>
+    <div class="grid grid-cols-2 gap-gutter-sm">
+      <button type="button" onclick="checkInEvent(&#39;Event QR Pass saved to device&#39;, 0)" class="py-gutter-sm rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md inline-flex items-center justify-center gap-gutter-xs active:scale-95 transition-transform">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+        <span>Save Pass</span>
+      </button>
+      <button type="button" onclick="document.getElementById(&#39;event-qr-modal&#39;).close()" class="py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md">Done</button>
+    </div>
+  </dialog>
+
+  <!-- Create / Edit Event Modal (President/VP) -->
+  <dialog id="create-event-modal" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-center justify-between mb-gutter-md">
+      <h2 id="ev-modal-heading" data-design-text-token="title-lg" class="font-title text-title-lg">Create Society Event</h2>
+      <button type="button" onclick="document.getElementById(&#39;create-event-modal&#39;).close()" aria-label="Close" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+      <input id="ev-input-title" type="text" placeholder="Event title (e.g. MATLAB Simulink Sprint)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      <div class="grid grid-cols-2 gap-gutter-xs">
+        <input id="ev-input-location" type="text" placeholder="Location (e.g. UAJK Main Hall)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+        <input id="ev-input-spot" type="text" placeholder="Spot (e.g. Auditorium Stage)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </div>
+      <input id="ev-input-guest" type="text" placeholder="Chief Guest (Name &amp; Designation)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      <div class="grid grid-cols-3 gap-gutter-xs">
+        <input id="ev-input-start" type="text" placeholder="Start (2:00 PM)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-sm py-gutter-sm font-mono text-mono-md">
+        <input id="ev-input-end" type="text" placeholder="End (5:30 PM)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-sm py-gutter-sm font-mono text-mono-md">
+        <input id="ev-input-arrival" type="text" placeholder="Guest (2:15 PM)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-sm py-gutter-sm font-mono text-mono-md">
+      </div>
+      <input id="ev-input-pts" type="number" placeholder="Points (+15)" value="15" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;create-event-modal&#39;).close()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface font-label text-label-lg">Cancel</button>
+      <button id="ev-modal-submit" type="button" onclick="saveEventChanges()" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">Publish Event</button>
+    </footer>
+  </dialog>
+
+  <!-- Banner / Memory Upload Modal -->
+  <dialog id="banner-upload-modal" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-center justify-between mb-gutter-md">
+      <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Upload Banner or Memory</h2>
+      <button type="button" onclick="document.getElementById(&#39;banner-upload-modal&#39;).close()" aria-label="Close" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+      <input id="banner-title-input" type="text" placeholder="Title (e.g. Chella Ground Expo Photo)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      <label class="flex flex-col gap-gutter-xs p-gutter-sm rounded-md bg-secondary text-on-secondary border border-secondary-container cursor-pointer">
+        <span class="font-label text-label-md">Select Photo / Banner from Device</span>
+        <input id="banner-file-input" type="file" accept="image/*" onchange="previewBannerFile()" class="font-mono text-mono-md">
+        <span id="banner-file-meta" class="font-mono text-mono-md text-on-surface-variant">No image chosen · Zero-bloat preview</span>
+      </label>
+      <input id="banner-url-input" type="url" placeholder="Or paste external URL (https://drive.google.com/...)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;banner-upload-modal&#39;).close()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface font-label text-label-lg">Cancel</button>
+      <button type="button" onclick="saveBannerUpload()" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">Upload / Save</button>
+    </footer>
+  </dialog>
+
+  <div id="event-toast" hidden role="status" aria-live="polite" class="fixed top-4 left-4 right-4 max-w-sm mx-auto bg-inverse-surface text-inverse-on-surface rounded-full px-gutter-lg py-gutter-sm shadow-xl flex items-center gap-gutter-sm z-50">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="event-toast-text" data-design-text-token="label-md" class="font-label text-label-md">Checked in!</span>
+  </div>
+
+  <script>
+    let editingCard = null;
+
+    function previewBannerFile() {
+      const file = document.getElementById('banner-file-input').files[0];
+      const meta = document.getElementById('banner-file-meta');
+      if (!file) return;
+      const kb = Math.max(1, Math.round(file.size / 1024));
+      meta.textContent = file.name + ' (' + kb + ' KB · Ready)';
+      if (!document.getElementById('banner-title-input').value.trim()) {
+        document.getElementById('banner-title-input').value = file.name.replace(/\.[^.]+$/, '');
+      }
+    }
+
+    function saveBannerUpload() {
+      const titleInput = document.getElementById('banner-title-input');
+      const urlInput = document.getElementById('banner-url-input');
+      const file = document.getElementById('banner-file-input').files[0];
+      const title = titleInput.value.trim() || (file ? file.name : 'Event Memory Photo');
+      const source = file ? (file.name + ' (' + Math.max(1, Math.round(file.size / 1024)) + ' KB)') : (urlInput.value.trim() || 'drive.google.com/eblite-media');
+      ebliteSupabase.request('event_banners', 'POST', { title, source_url: source });
+
+      const appendMemoryRow = (thumbUrl) => {
+        const row = document.createElement('div');
+        row.className = 'p-gutter-sm rounded-lg bg-surface-container-lowest border border-secondary-container flex items-center justify-between gap-gutter-sm';
+        const thumbHtml = thumbUrl
+          ? '<img src="' + thumbUrl + '" alt="' + title.replace(/"/g, '&quot;') + '" class="w-11 h-11 rounded-lg object-cover border border-secondary-container shrink-0">'
+          : '<div class="w-11 h-11 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_library</span></div>';
+        row.innerHTML = '<div class="flex items-center gap-gutter-sm min-w-0">' + thumbHtml + '<div class="min-w-0"><p class="font-label text-label-md text-on-surface">' + title.replace(/</g, '&lt;') + '</p><p class="font-mono text-mono-md text-on-surface-variant truncate">' + source.replace(/</g, '&lt;') + '</p></div></div><button type="button" onclick="checkInEvent(\'Downloading ' + title.replace(/'/g, '') + '...\', 0)" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span><span>Download</span></button>';
+        document.getElementById('banners-grid').prepend(row);
+      };
+
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = (e) => appendMemoryRow(e.target.result);
+        reader.readAsDataURL(file);
+      } else {
+        appendMemoryRow(null);
+      }
+
+      titleInput.value = '';
+      urlInput.value = '';
+      document.getElementById('banner-file-input').value = '';
+      document.getElementById('banner-file-meta').textContent = 'No image chosen · Zero-bloat preview';
+      document.getElementById('banner-upload-modal').close();
+      checkInEvent('Uploaded memory: ' + title, 0);
+    }
+
+    function checkInEvent(title, pts, btn) {
+      if (btn && !btn.dataset.done) {
+        btn.dataset.done = '1';
+        const isReg = btn.textContent.includes('Register');
+        btn.textContent = isReg ? 'Registered ✓' : 'Checked In ✓';
+        btn.className = 'px-gutter-lg py-gutter-sm rounded-full bg-inverse-surface text-primary font-label text-label-md shadow-sm';
+        ebliteSupabase.request('event_registrations', 'POST', { event_title: title, action_type: isReg ? 'register' : 'checkin', points: pts });
+        const countEl = document.getElementById('live-checkin-count');
+        if (countEl && title.includes('Robotics')) {
+          let totalUsers = 5;
+          try {
+            const raw = JSON.parse(localStorage.getItem('eblite_registered_users') || 'null');
+            if (Array.isArray(raw) && raw.length) totalUsers = raw.length;
+          } catch (e) {}
+          countEl.textContent = Math.min(totalUsers, 5) + ' / ' + totalUsers + ' Checked In';
+        }
+      }
+      const toast = document.getElementById('event-toast');
+      document.getElementById('event-toast-text').textContent = pts > 0 ? (title + ' · +' + pts + ' pts credited') : title;
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 3000);
+    }
+
+    function openCreateEventModal() {
+      editingCard = null;
+      document.getElementById('ev-modal-heading').textContent = 'Create Society Event';
+      document.getElementById('ev-modal-submit').textContent = 'Publish Event';
+      ['title', 'location', 'spot', 'guest', 'start', 'end', 'arrival'].forEach((k) => {
+        document.getElementById('ev-input-' + k).value = '';
+      });
+      document.getElementById('ev-input-pts').value = '15';
+      document.getElementById('create-event-modal').showModal();
+    }
+
+    function openEditEventModal(card) {
+      editingCard = card;
+      document.getElementById('ev-modal-heading').textContent = 'Edit Event Details';
+      document.getElementById('ev-modal-submit').textContent = 'Save Changes';
+      document.getElementById('ev-input-title').value = card.dataset.title || '';
+      document.getElementById('ev-input-location').value = card.dataset.location || '';
+      document.getElementById('ev-input-spot').value = card.dataset.spot || '';
+      document.getElementById('ev-input-guest').value = card.dataset.guest || '';
+      document.getElementById('ev-input-start').value = card.dataset.start || '';
+      document.getElementById('ev-input-end').value = card.dataset.end || '';
+      document.getElementById('ev-input-arrival').value = card.dataset.arrival || '';
+      document.getElementById('ev-input-pts').value = card.dataset.pts || '15';
+      document.getElementById('create-event-modal').showModal();
+    }
+
+    function saveEventChanges() {
+      const title = document.getElementById('ev-input-title').value.trim() || 'MATLAB Simulink Sprint';
+      const location = document.getElementById('ev-input-location').value.trim() || 'EE Block';
+      const spot = document.getElementById('ev-input-spot').value.trim() || 'Lab 1 Bay A';
+      const guest = document.getElementById('ev-input-guest').value.trim() || 'Dr. Kamran Rashid (Supervisor)';
+      const start = document.getElementById('ev-input-start').value.trim() || '10:00 AM';
+      const end = document.getElementById('ev-input-end').value.trim() || '1:00 PM';
+      const arrival = document.getElementById('ev-input-arrival').value.trim() || '10:15 AM';
+      const pts = parseInt(document.getElementById('ev-input-pts').value, 10) || 15;
+
+      if (editingCard) {
+        const prevTitle = editingCard.dataset.title || title;
+        editingCard.dataset.title = title;
+        editingCard.dataset.location = location;
+        editingCard.dataset.spot = spot;
+        editingCard.dataset.guest = guest;
+        editingCard.dataset.start = start;
+        editingCard.dataset.end = end;
+        editingCard.dataset.arrival = arrival;
+        editingCard.dataset.pts = String(pts);
+        editingCard.querySelector('.ev-title').textContent = title;
+        editingCard.querySelector('.ev-location').textContent = location;
+        editingCard.querySelector('.ev-spot').textContent = spot;
+        editingCard.querySelector('.ev-time').textContent = start + ' – ' + end;
+        editingCard.querySelector('.ev-arrival').textContent = arrival;
+        editingCard.querySelector('.ev-guest').textContent = guest;
+        editingCard.querySelector('.ev-pts').textContent = '+' + pts + ' pts';
+        ebliteSupabase.request('events', 'PATCH', { title, location, spot, chief_guest: guest, start_time: start, end_time: end, guest_arrival: arrival, points: pts }, '?title=eq.' + encodeURIComponent(prevTitle));
+        document.getElementById('create-event-modal').close();
+        checkInEvent('Updated: ' + title, 0);
+        return;
+      }
+
+      ebliteSupabase.request('events', 'POST', { title, location, spot, chief_guest: guest, start_time: start, end_time: end, guest_arrival: arrival, points: pts, status: 'upcoming' });
+      const esc = (s) => s.replace(/</g, '&lt;');
+      const card = document.createElement('article');
+      card.dataset.status = 'upcoming';
+      card.dataset.title = title;
+      card.dataset.location = location;
+      card.dataset.spot = spot;
+      card.dataset.guest = guest;
+      card.dataset.start = start;
+      card.dataset.end = end;
+      card.dataset.arrival = arrival;
+      card.dataset.pts = String(pts);
+      card.className = 'event-card bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up';
+      card.innerHTML = '<div class="bg-inverse-surface text-inverse-on-surface rounded-lg px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-xs"><span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary"><span class="material-symbols-outlined text-title-md" aria-hidden="true">timer</span><span>STARTS IN</span></span><span class="ev-live-timer font-mono text-mono-md tabular-nums text-inverse-on-surface" data-mode="countdown" data-seconds="14400">04:00:00</span></div><div class="flex items-start justify-between gap-gutter-sm"><div><span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">Upcoming · Open Reg</span><h2 class="ev-title font-title text-title-md mt-gutter-xs">' + esc(title) + '</h2></div><div class="flex items-center gap-gutter-xs shrink-0"><button type="button" onclick="openEditEventModal(this.closest(\'.event-card\'))" aria-label="Edit event" class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface border border-secondary-container flex items-center justify-center"><span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span></button><span class="ev-pts px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums">+' + pts + ' pts</span></div></div><div class="grid grid-cols-2 gap-gutter-xs bg-surface-container-lowest/80 rounded-lg p-gutter-sm border border-secondary-container text-on-surface"><div><span class="font-label text-label-md text-on-surface-variant">Location</span><p class="ev-location font-label text-label-md">' + esc(location) + '</p></div><div><span class="font-label text-label-md text-on-surface-variant">Spot</span><p class="ev-spot font-label text-label-md">' + esc(spot) + '</p></div><div><span class="font-label text-label-md text-on-surface-variant">Start · End Time</span><p class="ev-time font-mono text-mono-md tabular-nums">' + esc(start) + ' – ' + esc(end) + '</p></div><div><span class="font-label text-label-md text-on-surface-variant">Guest Arrival</span><p class="ev-arrival font-mono text-mono-md tabular-nums">' + esc(arrival) + '</p></div><div class="col-span-2 pt-gutter-xs border-t border-outline-variant/50"><span class="font-label text-label-md text-on-surface-variant">Chief Guest: </span><span class="ev-guest font-label text-label-md">' + esc(guest) + '</span></div></div><div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs"><button type="button" onclick="openEventPassModal(this.closest(\'.event-card\'))" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-secondary-container font-label text-label-md inline-flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span><span>Event Pass</span></button><button type="button" onclick="checkInEvent(\'Registered for ' + title.replace(/'/g, '') + '\', ' + pts + ', this)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md shrink-0">Register</button></div>';
+      const firstCard = document.querySelector('.event-card');
+      if (firstCard && firstCard.parentNode) {
+        firstCard.parentNode.insertBefore(card, firstCard.nextSibling);
+      }
+      const total = document.querySelectorAll('.event-card').length;
+      document.getElementById('ev-filter-all').textContent = 'All (' + total + ')';
+      document.getElementById('create-event-modal').close();
+      checkInEvent('Published: ' + title, 0);
+    }
+
+    function openEventPassModal(card) {
+      if (card) {
+        const title = card.dataset.title || 'EBLITE Society Event';
+        const location = card.dataset.location || 'UAJK Campus';
+        const spot = card.dataset.spot || 'Main Hall';
+        const start = card.dataset.start || '2:00 PM';
+        const end = card.dataset.end || '5:00 PM';
+        const guest = card.dataset.guest || 'Society Executive';
+        const pts = card.dataset.pts || '15';
+        document.getElementById('qr-ev-title').textContent = title;
+        document.getElementById('qr-ev-meta').textContent = location + ' · ' + spot + ' · ' + start + ' – ' + end + ' · Chief Guest: ' + guest;
+        document.getElementById('qr-ev-pts').textContent = '+' + pts + ' pts · Verified Entry';
+      }
+      document.getElementById('event-qr-modal').showModal();
+    }
+
+    const holdVotes = { yes: 184, maybe: 36, no: 16 };
+    let myHoldVote = 'yes';
+    function voteHoldEvent(choice) {
+      if (myHoldVote !== choice) {
+        holdVotes[myHoldVote] = Math.max(0, holdVotes[myHoldVote] - 1);
+        holdVotes[choice] += 1;
+        myHoldVote = choice;
+      }
+      const total = holdVotes.yes + holdVotes.maybe + holdVotes.no;
+      document.getElementById('hold-poll-total').textContent = total + ' votes';
+      ['yes', 'maybe', 'no'].forEach((k) => {
+        const pct = Math.round((holdVotes[k] / total) * 100);
+        document.getElementById('hold-pct-' + k).textContent = holdVotes[k] + ' (' + pct + '%)';
+        document.getElementById('hold-bar-' + k).style.width = pct + '%';
+        const btn = document.getElementById('hold-btn-' + k);
+        const active = k === choice;
+        btn.classList.toggle('border-primary', active);
+        btn.classList.toggle('bg-primary-container/60', active);
+        btn.classList.toggle('border-outline-variant', !active);
+        btn.classList.toggle('bg-surface-container-low', !active);
+      });
+      ebliteSupabase.request('event_polls', 'POST', { poll_type: 'hold_event', choice, event_title: 'EBLITE Sports & Tech Gala' });
+      checkInEvent('Vote recorded for Event Poll', 0);
+    }
+
+    let mySpotVoteIdx = 0;
+    function renderSpotPoll() {
+      const btns = document.querySelectorAll('#spot-poll-list .spot-poll-btn');
+      let total = 0;
+      let maxVotes = -1;
+      let leaderLabel = '';
+      btns.forEach((b) => {
+        const v = parseInt(b.querySelector('.spot-count').dataset.votes, 10) || 0;
+        total += v;
+        if (v > maxVotes) {
+          maxVotes = v;
+          leaderLabel = b.querySelector('span').textContent.split('·')[0].trim();
+        }
+      });
+      btns.forEach((b, idx) => {
+        const countEl = b.querySelector('.spot-count');
+        const v = parseInt(countEl.dataset.votes, 10) || 0;
+        const pct = total > 0 ? Math.round((v / total) * 100) : 0;
+        countEl.textContent = v + ' (' + pct + '%)';
+        const active = idx === mySpotVoteIdx;
+        b.classList.toggle('border-primary', active);
+        b.classList.toggle('bg-primary-container/50', active);
+        b.classList.toggle('border-outline-variant', !active);
+        b.classList.toggle('bg-surface-container-low', !active);
+      });
+      if (leaderLabel) {
+        document.getElementById('spot-poll-leader').textContent = 'Leading: ' + leaderLabel;
+      }
+    }
+
+    function voteSpotOption(idx) {
+      const btns = document.querySelectorAll('#spot-poll-list .spot-poll-btn');
+      if (!btns[idx]) return;
+      if (mySpotVoteIdx !== idx && btns[mySpotVoteIdx]) {
+        const prevEl = btns[mySpotVoteIdx].querySelector('.spot-count');
+        prevEl.dataset.votes = String(Math.max(0, (parseInt(prevEl.dataset.votes, 10) || 0) - 1));
+        const nextEl = btns[idx].querySelector('.spot-count');
+        nextEl.dataset.votes = String((parseInt(nextEl.dataset.votes, 10) || 0) + 1);
+        mySpotVoteIdx = idx;
+      }
+      renderSpotPoll();
+      const chosenSpot = btns[idx].querySelector('span').textContent.trim();
+      ebliteSupabase.request('event_polls', 'POST', { poll_type: 'location_spot', choice: chosenSpot, event_title: 'EBLITE Sports & Tech Gala' });
+      checkInEvent('Location & Spot vote saved', 0);
+    }
+
+    function addCustomSpotOption() {
+      const input = document.getElementById('custom-spot-input');
+      const val = input.value.trim();
+      if (!val) return;
+      ebliteSupabase.request('event_poll_options', 'POST', { label: val, event_title: 'EBLITE Sports & Tech Gala' });
+      const list = document.getElementById('spot-poll-list');
+      const idx = list.querySelectorAll('.spot-poll-btn').length;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.onclick = () => voteSpotOption(idx);
+      btn.className = 'spot-poll-btn w-full rounded-md border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-xs flex items-center justify-between font-label text-label-md active:scale-95 transition-transform';
+      btn.innerHTML = '<span>' + val.replace(/</g, '&lt;') + '</span><span class="spot-count font-mono text-mono-md tabular-nums" data-votes="1">1 (1%)</span>';
+      list.appendChild(btn);
+      input.value = '';
+      voteSpotOption(idx);
+    }
+
+    function formatClock(totalSec) {
+      const s = Math.max(0, totalSec);
+      const d = Math.floor(s / 86400);
+      const h = Math.floor((s % 86400) / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      const sec = s % 60;
+      const pad = (n) => String(n).padStart(2, '0');
+      return (d > 0 ? d + 'd ' : '') + pad(h) + ':' + pad(m) + ':' + pad(sec);
+    }
+
+    setInterval(() => {
+      document.querySelectorAll('.ev-live-timer').forEach((el) => {
+        const mode = el.dataset.mode;
+        if (mode === 'live') {
+          const elapsed = (parseInt(el.dataset.elapsed, 10) || 0) + 1;
+          const remaining = Math.max(0, (parseInt(el.dataset.remaining, 10) || 0) - 1);
+          el.dataset.elapsed = String(elapsed);
+          el.dataset.remaining = String(remaining);
+          el.textContent = formatClock(elapsed) + ' · ' + formatClock(remaining) + ' left';
+        } else if (mode === 'countdown') {
+          const sec = Math.max(0, (parseInt(el.dataset.seconds, 10) || 0) - 1);
+          el.dataset.seconds = String(sec);
+          el.textContent = formatClock(sec);
+        }
+      });
+    }, 1000);
+
+    const ebliteSupabase = {
+      url: 'https://uhgwmtahfyjcqlzsstej.supabase.co',
+      key: () => window.EBLITE_SUPABASE_ANON_KEY || localStorage.getItem('eblite_supabase_anon_key') || 'sb_publishable_rZ9bVEmGQZXcg3kDc0jbbw_w7UUjwso',
+      async request(table, method, payload, query) {
+        const k = this.key();
+        if (!k) return null;
+        try {
+          const res = await fetch(this.url + '/rest/v1/' + table + (query || ''), {
+            method: method || 'GET',
+            headers: {
+              apikey: k,
+              Authorization: 'Bearer ' + (localStorage.getItem('eblite_access_token') || k),
+              'Content-Type': 'application/json',
+              Prefer: 'return=representation'
+            },
+            body: payload ? JSON.stringify(payload) : undefined
+          });
+          return res.ok ? await res.json() : null;
+        } catch (e) { return null; }
+      }
+    };
+
+    function filterEvents(status) {
+      document.querySelectorAll('.event-card').forEach((card) => {
+        card.hidden = !(status === 'all' || card.dataset.status === status);
+      });
+      document.querySelectorAll('.ev-filter').forEach((chip) => {
+        const isActive = chip.id === 'ev-filter-' + status;
+        chip.classList.toggle('ring-2', isActive);
+        chip.classList.toggle('ring-on-surface', isActive);
+      });
+    }
+
+    (function hydrateEventsFromSupabase() {
+      ebliteSupabase.request('events', 'GET', null, '?select=*&order=created_at.desc').then((rows) => {
+        if (Array.isArray(rows) && rows.length) {
+          localStorage.setItem('eblite_events_cache', JSON.stringify(rows));
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

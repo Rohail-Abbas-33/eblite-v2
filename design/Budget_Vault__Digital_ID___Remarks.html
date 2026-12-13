@@ -1,0 +1,602 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EBLITE Society — Budget Vault, Digital ID &amp; Remarks</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f11dded9d81d99cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-grey': '#E5E7EB',
+        'vibrant-yellow': '#FACC15',
+        'active-amber': '#EAB308',
+        'soft-yellow': '#FEF9C3',
+        'lavender-soft': '#EDE9FE',
+        'lavender-accent': '#DDD6FE',
+        'peach-soft': '#FFEDD5',
+        'peach-accent': '#FDBA74',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'primary': '#FACC15',
+        'on-primary': '#231B00',
+        'primary-container': '#FEF9C3',
+        'on-primary-container': '#3C2F00',
+        'secondary': '#EDE9FE',
+        'on-secondary': '#1B1735',
+        'secondary-container': '#DDD6FE',
+        'on-secondary-container': '#302C4B',
+        'tertiary': '#FFEDD5',
+        'on-tertiary': '#2C1600',
+        'tertiary-container': '#FDBA74',
+        'on-tertiary-container': '#492900',
+        'surface': '#E5E7EB',
+        'on-surface': '#191C1F',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF1F5',
+        'surface-container': '#E0E2E6',
+        'surface-container-high': '#C4C7CA',
+        'on-surface-variant': '#44474A',
+        'outline': '#74777B',
+        'outline-variant': '#C4C7CA',
+        'inverse-surface': '#191C1F',
+        'inverse-on-surface': '#EFF1F5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes ecgPulse { 0% { stroke-dashoffset: 120; } 50% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -120; } }
+    @keyframes nodeGlow { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.12); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes springIn { 0% { opacity: 0; transform: scale(0.94) translateY(8px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+    .ecg-trace { stroke-dasharray: 120; animation: ecgPulse 2.4s linear infinite; }
+    .circuit-node { animation: nodeGlow 1.8s ease-in-out infinite; }
+    .animate-fade-up { animation: fadeUp 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+    dialog[open] { animation: springIn 260ms cubic-bezier(0.2, 0, 0, 1) both; }
+    @media (prefers-reduced-motion: reduce) { .ecg-trace, .circuit-node, .animate-fade-up, dialog[open] { animation: none; } }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col">
+
+    <!-- Shared App Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-lg bg-inverse-surface text-inverse-on-surface rounded-b-xl flex flex-col gap-gutter-md shadow-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-lg bg-surface-container-lowest/10 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 48 48" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M25 8L17 22H24L21 34L31 19H24L25 8Z" fill="#FACC15" fill-opacity="0.25" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"></path>
+              <path class="ecg-trace" d="M6 28H14L17 21L21 35L25 18L29 30L32 26H42" stroke="#DDD6FE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle class="circuit-node" cx="10" cy="12" r="2.2" fill="#FACC15" style="transform-box: fill-box; transform-origin: center;"></circle>
+              <circle class="circuit-node" cx="38" cy="36" r="2.2" fill="#FDBA74" style="transform-box: fill-box; transform-origin: center; animation-delay: 0.9s;"></circle>
+            </svg>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-inverse-on-surface">EBLITE SOCIETY</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-primary">UAJK · EE &amp; BMET</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" onclick="exportBudgetCsv()" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span>CSV</span>
+          </button>
+          <a href="../auth/AuthPortal.html" id="header-role-pill" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">President</a>
+        </div>
+      </div>
+
+      <!-- Role Preview Switcher (President / VP vs Student) -->
+      <div class="flex items-center justify-between gap-gutter-xs bg-surface-container-lowest/10 rounded-full p-gutter-xs">
+        <span class="font-label text-label-md text-inverse-on-surface pl-gutter-sm">View as:</span>
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" onclick="setBudgetRole(&#39;president&#39;)" id="role-view-president" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">President</button>
+          <button type="button" onclick="setBudgetRole(&#39;vp&#39;)" id="role-view-vp" class="px-gutter-sm py-gutter-xs rounded-full text-inverse-on-surface font-label text-label-md">VP</button>
+          <button type="button" onclick="setBudgetRole(&#39;student&#39;)" id="role-view-student" class="px-gutter-sm py-gutter-xs rounded-full text-inverse-on-surface font-label text-label-md">Student</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- Digital Member ID Card with Profile Picture Upload -->
+      <section aria-label="Digital Member ID Card">
+        <article class="bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-lg shadow-md flex flex-col gap-gutter-md animate-fade-up">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <label for="id-avatar-input" class="relative w-12 h-12 rounded-full bg-inverse-surface text-primary font-headline text-title-md flex items-center justify-center shrink-0 cursor-pointer overflow-hidden border-2 border-primary" title="Update Profile Picture">
+                <span id="id-avatar-initials">HT</span>
+                <img id="id-avatar-img" alt="Profile picture" hidden class="w-full h-full object-cover">
+                <span class="absolute -bottom-0.5 -right-0.5 w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm">
+                  <span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span>
+                </span>
+                <input id="id-avatar-input" type="file" accept="image/*" onchange="updateMyProfilePic(this)" class="sr-only">
+              </label>
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md">EBLITE DIGITAL ID · UAJK</p>
+                <h1 data-design-text-token="headline-md" class="font-headline text-headline-md">Hamza Tariq</h1>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <button type="button" onclick="showBudgetToast(&#39;Downloading Digital Member ID Pass...&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-primary font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                <span>ID</span>
+              </button>
+              <button type="button" onclick="toggleIdQr()" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+                <span id="id-qr-btn-label">Show QR</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="id-details-row" class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-primary">
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Roll Number</p>
+              <p data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">2024-EE-042</p>
+            </div>
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Department</p>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg">Electrical Engg.</p>
+            </div>
+          </div>
+
+          <div id="id-qr-row" hidden class="pt-gutter-sm border-t border-primary flex items-center justify-between gap-gutter-md">
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md">Verified Member Pass</p>
+              <p data-design-text-token="mono-md" class="font-mono text-mono-md">EBLITE-2024-EE-042</p>
+            </div>
+            <span class="material-symbols-outlined text-display-lg-mobile text-on-primary-container" aria-hidden="true">qr_code_2</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Budget Vault (Restricted to President & Vice President) -->
+      <section id="budget-vault-section" aria-label="Budget Vault" class="bg-tertiary text-on-tertiary border border-tertiary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-md animate-fade-up">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Budget Vault</h2>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">President &amp; VP Only · Direct Control</p>
+          </div>
+          <div id="budget-admin-actions" class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="document.getElementById(&#39;add-budget-modal&#39;).showModal()" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-tertiary-container font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span>Update</span>
+            </button>
+            <button type="button" onclick="exportBudgetCsv()" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs shadow-sm active:scale-95 transition-transform">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">table_view</span>
+              <span>CSV</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Visible ONLY to President & Vice President -->
+        <div id="budget-privileged-view" class="flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-sm border border-tertiary-container">
+              <span class="font-label text-label-md text-on-surface-variant">Funds</span>
+              <p id="budget-funds" data-funds="60500" class="font-mono text-mono-md tabular-nums text-on-surface mt-gutter-xs">PKR 60,500</p>
+            </div>
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-sm border border-tertiary-container">
+              <span class="font-label text-label-md text-on-surface-variant">Expense</span>
+              <p id="budget-expense" data-expense="18000" class="font-mono text-mono-md tabular-nums text-on-surface mt-gutter-xs">PKR 18,000</p>
+            </div>
+            <div class="bg-primary-container rounded-lg p-gutter-sm border border-primary">
+              <span class="font-label text-label-md text-on-primary-container">Saving</span>
+              <p id="budget-balance" data-balance="42500" class="font-mono text-mono-md tabular-nums text-on-primary-container mt-gutter-xs">PKR 42,500</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" onclick="openBudgetPreset(&#39;funds&#39;)" class="py-gutter-xs px-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-tertiary-container font-label text-label-md active:scale-95 transition-transform">+ Funds</button>
+            <button type="button" onclick="openBudgetPreset(&#39;expense&#39;)" class="py-gutter-xs px-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-tertiary-container font-label text-label-md active:scale-95 transition-transform">+ Expense</button>
+            <button type="button" onclick="openBudgetPreset(&#39;saving&#39;)" class="py-gutter-xs px-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">Set Saving</button>
+          </div>
+
+          <div id="budget-ledger-list" class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between py-gutter-xs border-b border-tertiary-container">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Robotics Expo Component Grant</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">- PKR 8,500</span>
+            </div>
+            <div class="flex items-center justify-between py-gutter-xs">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Annual Society Dues (Batch 2025)</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">+ PKR 18,000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shown to Regular Students -->
+        <div id="budget-restricted-notice" hidden class="bg-surface-container-lowest rounded-lg p-gutter-md border border-tertiary-container flex items-center gap-gutter-sm text-on-surface">
+          <span class="material-symbols-outlined text-headline-md text-on-surface-variant" aria-hidden="true">lock</span>
+          <div>
+            <p class="font-title text-title-md">Restricted to President &amp; VP</p>
+            <p class="font-body text-body-md text-on-surface-variant">Funds, Expense, and Saving totals are visible only to the Society President and Vice President.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Supervisor Official Remarks (Lavender) -->
+      <section aria-label="Supervisor Official Remarks" class="bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md">Supervisor Official Remarks</h2>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">Dr. Kamran</span>
+        </div>
+        <p id="latest-remark-text" data-design-text-token="body-md" class="font-body text-body-md">&#34;Q4 Robotics &amp; ECG Expo budget approved. Please export the CSV ledger after event close.&#34;</p>
+        <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+          <input id="remark-input" type="text" placeholder="Post official supervisor remark..." class="flex-1 rounded-full bg-surface-container-lowest border border-outline-variant px-gutter-md py-gutter-xs font-body text-body-md text-on-surface">
+          <button type="button" onclick="postRemark()" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">Post</button>
+        </div>
+      </section>
+
+      <!-- Account & Session Controls (Logout & Self-Service Delete Account) -->
+      <section aria-label="Account Controls" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Account &amp; Session</h2>
+            <p class="font-label text-label-md text-on-surface-variant">Signed in as Hamza Tariq · 2024-EE-042</p>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">manage_accounts</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="logoutUser()" class="py-gutter-sm px-gutter-md rounded-full bg-secondary text-on-secondary border border-secondary-container font-label text-label-md inline-flex items-center justify-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span>Logout</span>
+          </button>
+          <button type="button" onclick="document.getElementById(&#39;delete-account-modal&#39;).showModal()" class="py-gutter-sm px-gutter-md rounded-full bg-tertiary text-on-tertiary border border-tertiary-container font-label text-label-md inline-flex items-center justify-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete_forever</span>
+            <span>Delete Account</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- 5-Tab Floating Bottom Dock -->
+    <nav aria-label="Primary" class="fixed bottom-4 left-4 right-4 z-40 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant shadow-xl">
+        <a href="../home/HomeDashboard.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Home</span>
+        </a>
+        <a href="../directory/MemberDirectory.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Directory</span>
+        </a>
+        <a href="../events/EventsCheckIn.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_scanner</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Events</span>
+        </a>
+        <a href="../study-vault/StudyVault.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_shared</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Vault</span>
+        </a>
+        <a href="../budget-id/BudgetAndId.html" aria-current="page" class="flex flex-col items-center justify-center py-gutter-xs rounded-full bg-primary text-on-primary">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Budget</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Add / Update Budget Modal (President & VP Only) -->
+  <dialog id="add-budget-modal" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-center justify-between mb-gutter-md">
+      <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Update Funds / Expense / Saving</h2>
+      <button type="button" onclick="document.getElementById(&#39;add-budget-modal&#39;).close()" aria-label="Close" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+      <input id="budget-entry-title" type="text" placeholder="Description (e.g. Lab Kit Grant)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <select id="budget-entry-type" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+          <option value="funds">+ Funds (Income)</option>
+          <option value="expense">- Expense</option>
+          <option value="saving">Set Saving Total</option>
+        </select>
+        <input id="budget-entry-amount" type="number" placeholder="5000" value="5000" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+      </div>
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;add-budget-modal&#39;).close()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface font-label text-label-lg">Cancel</button>
+      <button type="button" onclick="addBudgetEntry()" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">Save</button>
+    </footer>
+  </dialog>
+
+  <!-- Confirm Delete Account Modal -->
+  <dialog id="delete-account-modal" role="alertdialog" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-center justify-between mb-gutter-sm">
+      <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Delete Your Account?</h2>
+      <button type="button" onclick="document.getElementById(&#39;delete-account-modal&#39;).close()" aria-label="Close" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <p class="font-body text-body-md text-on-surface-variant mb-gutter-lg">This permanently removes your EBLITE Society profile, Digital ID, and attendance points. This cannot be undone.</p>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;delete-account-modal&#39;).close()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface font-label text-label-lg">Cancel</button>
+      <button type="button" onclick="confirmDeleteAccount()" class="px-gutter-lg py-gutter-sm rounded-full bg-inverse-surface text-primary font-label text-label-lg">Yes, Delete</button>
+    </footer>
+  </dialog>
+
+  <!-- In-App CSV Export Preview Modal -->
+  <dialog id="csv-preview-modal" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-center justify-between mb-gutter-sm">
+      <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Budget Ledger CSV</h2>
+      <button type="button" onclick="document.getElementById(&#39;csv-preview-modal&#39;).close()" aria-label="Close" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <pre id="csv-preview-text" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-sm font-mono text-mono-md overflow-x-auto mb-gutter-md whitespace-pre-wrap"></pre>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;csv-preview-modal&#39;).close()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface font-label text-label-lg">Close</button>
+      <button type="button" onclick="copyCsvText()" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">Copy CSV</button>
+    </footer>
+  </dialog>
+
+  <div id="budget-toast" hidden role="status" aria-live="polite" class="fixed top-4 left-4 right-4 max-w-sm mx-auto bg-inverse-surface text-inverse-on-surface rounded-full px-gutter-lg py-gutter-sm shadow-xl flex items-center gap-gutter-sm z-50">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="budget-toast-text" data-design-text-token="label-md" class="font-label text-label-md">Exported</span>
+  </div>
+
+  <script>
+    const ebliteSupabase = {
+      url: 'https://uhgwmtahfyjcqlzsstej.supabase.co',
+      key: () => window.EBLITE_SUPABASE_ANON_KEY || localStorage.getItem('eblite_supabase_anon_key') || 'sb_publishable_rZ9bVEmGQZXcg3kDc0jbbw_w7UUjwso',
+      async request(table, method, payload, query) {
+        const k = this.key();
+        if (!k) return null;
+        try {
+          const res = await fetch(this.url + '/rest/v1/' + table + (query || ''), {
+            method: method || 'GET',
+            headers: {
+              apikey: k,
+              Authorization: 'Bearer ' + (localStorage.getItem('eblite_access_token') || k),
+              'Content-Type': 'application/json',
+              Prefer: 'return=representation'
+            },
+            body: payload ? JSON.stringify(payload) : undefined
+          });
+          return res.ok ? await res.json() : null;
+        } catch (e) { return null; }
+      }
+    };
+
+    let activeBudgetRole = 'president';
+    function setBudgetRole(role) {
+      activeBudgetRole = role;
+      const isLeader = role === 'president' || role === 'vp';
+      document.getElementById('budget-privileged-view').hidden = !isLeader;
+      document.getElementById('budget-admin-actions').hidden = !isLeader;
+      document.getElementById('budget-restricted-notice').hidden = isLeader;
+      document.getElementById('header-role-pill').textContent = role === 'president' ? 'President' : (role === 'vp' ? 'Vice President' : 'Student');
+      ['president', 'vp', 'student'].forEach((r) => {
+        const btn = document.getElementById('role-view-' + r);
+        const active = r === role;
+        btn.className = active
+          ? 'px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md'
+          : 'px-gutter-sm py-gutter-xs rounded-full text-inverse-on-surface font-label text-label-md';
+      });
+    }
+
+    function openBudgetPreset(type) {
+      if (activeBudgetRole !== 'president' && activeBudgetRole !== 'vp') {
+        showBudgetToast('Restricted to President & Vice President');
+        return;
+      }
+      document.getElementById('budget-entry-type').value = type;
+      document.getElementById('add-budget-modal').showModal();
+    }
+
+    function updateMyProfilePic(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const url = e.target.result;
+        const img = document.getElementById('id-avatar-img');
+        img.src = url;
+        img.hidden = false;
+        document.getElementById('id-avatar-initials').hidden = true;
+        localStorage.setItem('eblite_my_avatar', url);
+        ebliteSupabase.request('profiles', 'PATCH', { avatar_url: url }, '?roll_number=eq.2024-EE-042');
+        showBudgetToast('Profile picture updated');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function showBudgetToast(msg) {
+      const toast = document.getElementById('budget-toast');
+      document.getElementById('budget-toast-text').textContent = msg;
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 3000);
+    }
+
+    function toggleIdQr() {
+      const details = document.getElementById('id-details-row');
+      const qr = document.getElementById('id-qr-row');
+      const label = document.getElementById('id-qr-btn-label');
+      const showingQr = qr.hidden;
+      qr.hidden = !showingQr;
+      details.hidden = showingQr;
+      label.textContent = showingQr ? 'Show ID' : 'Show QR';
+    }
+
+    function addBudgetEntry() {
+      if (activeBudgetRole !== 'president' && activeBudgetRole !== 'vp') {
+        showBudgetToast('Only President & VP can modify budget');
+        return;
+      }
+      const title = document.getElementById('budget-entry-title').value.trim() || 'Society Budget Update';
+      const type = document.getElementById('budget-entry-type').value;
+      const amt = Math.abs(parseInt(document.getElementById('budget-entry-amount').value, 10) || 5000);
+      const fundsEl = document.getElementById('budget-funds');
+      const expEl = document.getElementById('budget-expense');
+      const balEl = document.getElementById('budget-balance');
+      let funds = parseInt(fundsEl.dataset.funds, 10) || 60500;
+      let expense = parseInt(expEl.dataset.expense, 10) || 18000;
+      let saving = parseInt(balEl.dataset.balance, 10) || 42500;
+
+      if (type === 'funds') {
+        funds += amt;
+        saving = funds - expense;
+      } else if (type === 'expense') {
+        expense += amt;
+        saving = funds - expense;
+      } else {
+        saving = amt;
+      }
+
+      fundsEl.dataset.funds = String(funds);
+      fundsEl.textContent = 'PKR ' + funds.toLocaleString('en-US');
+      expEl.dataset.expense = String(expense);
+      expEl.textContent = 'PKR ' + expense.toLocaleString('en-US');
+      balEl.dataset.balance = String(saving);
+      balEl.textContent = 'PKR ' + saving.toLocaleString('en-US');
+
+      ebliteSupabase.request('budget_ledger', 'POST', { title, entry_type: type, amount: amt, funds_total: funds, expense_total: expense, saving_total: saving });
+
+      const row = document.createElement('div');
+      row.className = 'flex items-center justify-between py-gutter-xs border-b border-tertiary-container';
+      const prefix = type === 'funds' ? '+ ' : (type === 'expense' ? '- ' : '= ');
+      row.innerHTML = '<span class="font-body text-body-md">' + title.replace(/</g, '&lt;') + '</span><span class="font-mono text-mono-md tabular-nums">' + prefix + 'PKR ' + amt.toLocaleString('en-US') + '</span>';
+      document.getElementById('budget-ledger-list').prepend(row);
+      document.getElementById('budget-entry-title').value = '';
+      document.getElementById('add-budget-modal').close();
+      showBudgetToast('Updated · Saving PKR ' + saving.toLocaleString('en-US'));
+    }
+
+    function exportBudgetCsv() {
+      if (activeBudgetRole !== 'president' && activeBudgetRole !== 'vp') {
+        showBudgetToast('Restricted to President & Vice President');
+        return;
+      }
+      const funds = document.getElementById('budget-funds').textContent;
+      const expense = document.getElementById('budget-expense').textContent;
+      const saving = document.getElementById('budget-balance').textContent;
+      const lines = ['Description,Amount'];
+      document.querySelectorAll('#budget-ledger-list > div').forEach((row) => {
+        const spans = row.querySelectorAll('span');
+        if (spans.length >= 2) {
+          lines.push('"' + spans[0].textContent.trim() + '","' + spans[1].textContent.trim() + '"');
+        }
+      });
+      lines.push('', '"TOTAL FUNDS","' + funds + '"', '"TOTAL EXPENSE","' + expense + '"', '"SAVING","' + saving + '"');
+      document.getElementById('csv-preview-text').textContent = lines.join('\n');
+      document.getElementById('csv-preview-modal').showModal();
+    }
+
+    function copyCsvText() {
+      const txt = document.getElementById('csv-preview-text').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).catch(() => {});
+      }
+      document.getElementById('csv-preview-modal').close();
+      showBudgetToast('Budget CSV copied to clipboard');
+    }
+
+    function postRemark() {
+      const input = document.getElementById('remark-input');
+      const val = input.value.trim();
+      if (!val) return;
+      document.getElementById('latest-remark-text').textContent = '"' + val + '"';
+      input.value = '';
+      showBudgetToast('Official Supervisor remark posted');
+    }
+
+    function logoutUser() {
+      localStorage.removeItem('eblite_access_token');
+      showBudgetToast('Logged out · Redirecting to Sign In...');
+      setTimeout(() => { window.location.href = '../auth/AuthPortal.html'; }, 900);
+    }
+
+    function confirmDeleteAccount() {
+      ebliteSupabase.request('profiles', 'DELETE', null, '?roll_number=eq.2024-EE-042');
+      localStorage.removeItem('eblite_access_token');
+      localStorage.removeItem('eblite_my_avatar');
+      document.getElementById('delete-account-modal').close();
+      showBudgetToast('Account deleted · Returning to Auth Portal');
+      setTimeout(() => { window.location.href = '../auth/AuthPortal.html'; }, 1000);
+    }
+
+    (function hydrateProfilePic() {
+      const saved = localStorage.getItem('eblite_my_avatar');
+      if (saved) {
+        const img = document.getElementById('id-avatar-img');
+        img.src = saved;
+        img.hidden = false;
+        document.getElementById('id-avatar-initials').hidden = true;
+      }
+    })();
+  </script>
+
+
+</body></html>

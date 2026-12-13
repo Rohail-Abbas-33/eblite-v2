@@ -1,0 +1,615 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EBLITE Society — Member Directory</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f11dded9d81d99cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-grey': '#E5E7EB',
+        'vibrant-yellow': '#FACC15',
+        'active-amber': '#EAB308',
+        'soft-yellow': '#FEF9C3',
+        'lavender-soft': '#EDE9FE',
+        'lavender-accent': '#DDD6FE',
+        'peach-soft': '#FFEDD5',
+        'peach-accent': '#FDBA74',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'primary': '#FACC15',
+        'on-primary': '#231B00',
+        'primary-container': '#FEF9C3',
+        'on-primary-container': '#3C2F00',
+        'secondary': '#EDE9FE',
+        'on-secondary': '#1B1735',
+        'secondary-container': '#DDD6FE',
+        'on-secondary-container': '#302C4B',
+        'tertiary': '#FFEDD5',
+        'on-tertiary': '#2C1600',
+        'tertiary-container': '#FDBA74',
+        'on-tertiary-container': '#492900',
+        'surface': '#E5E7EB',
+        'on-surface': '#191C1F',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF1F5',
+        'surface-container': '#E0E2E6',
+        'surface-container-high': '#C4C7CA',
+        'on-surface-variant': '#44474A',
+        'outline': '#74777B',
+        'outline-variant': '#C4C7CA',
+        'inverse-surface': '#191C1F',
+        'inverse-on-surface': '#EFF1F5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes ecgPulse { 0% { stroke-dashoffset: 120; } 50% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -120; } }
+    @keyframes nodeGlow { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.12); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes springIn { 0% { opacity: 0; transform: scale(0.94) translateY(8px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+    .ecg-trace { stroke-dasharray: 120; animation: ecgPulse 2.4s linear infinite; }
+    .circuit-node { animation: nodeGlow 1.8s ease-in-out infinite; }
+    .animate-fade-up { animation: fadeUp 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+    dialog[open] { animation: springIn 260ms cubic-bezier(0.2, 0, 0, 1) both; }
+    @media (prefers-reduced-motion: reduce) { .ecg-trace, .circuit-node, .animate-fade-up, dialog[open] { animation: none; } }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col">
+
+    <!-- Shared App Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-lg bg-inverse-surface text-inverse-on-surface rounded-b-xl flex flex-col gap-gutter-md shadow-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-lg bg-surface-container-lowest/10 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 48 48" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M25 8L17 22H24L21 34L31 19H24L25 8Z" fill="#FACC15" fill-opacity="0.25" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"></path>
+              <path class="ecg-trace" d="M6 28H14L17 21L21 35L25 18L29 30L32 26H42" stroke="#DDD6FE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle class="circuit-node" cx="10" cy="12" r="2.2" fill="#FACC15" style="transform-box: fill-box; transform-origin: center;"></circle>
+              <circle class="circuit-node" cx="38" cy="36" r="2.2" fill="#FDBA74" style="transform-box: fill-box; transform-origin: center; animation-delay: 0.9s;"></circle>
+            </svg>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-inverse-on-surface">EBLITE SOCIETY</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-primary">UAJK · EE &amp; BMET</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <span id="dir-header-count" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-mono text-mono-md tabular-nums">5 Registered</span>
+          <a href="../auth/AuthPortal.html" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">President</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg pb-28 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md">Directory &amp; Team</h1>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">President / VP Assign</span>
+      </div>
+
+      <!-- Segmented View Switcher: Live Members vs Team & Wings -->
+      <div role="tablist" aria-label="Directory views" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-low border border-outline-variant">
+        <button type="button" role="tab" id="view-tab-members" aria-selected="true" onclick="switchDirView(&#39;members&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md shadow-sm transition-colors duration-state-change">Members (<span id="dir-tab-count">5</span>)</button>
+        <button type="button" role="tab" id="view-tab-wings" aria-selected="false" onclick="switchDirView(&#39;wings&#39;)" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">Team &amp; Wings</button>
+      </div>
+
+      <!-- Panel 1: Searchable Member Directory -->
+      <div id="dir-panel-members" class="flex flex-col gap-gutter-md animate-fade-up">
+        <label class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant text-title-md pointer-events-none">search</span>
+          <input id="dir-search" type="search" oninput="filterDirectory()" placeholder="Search registered members by name or roll..." class="w-full rounded-full bg-surface-container-lowest border border-outline-variant pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+        </label>
+
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" onclick="setDeptFilter(&#39;all&#39;)" id="filter-all" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">All (5)</button>
+          <button type="button" onclick="setDeptFilter(&#39;EE&#39;)" id="filter-EE" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md">EE (3)</button>
+          <button type="button" onclick="setDeptFilter(&#39;BMET&#39;)" id="filter-BMET" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md">BMET (2)</button>
+        </div>
+
+        <section id="directory-list" class="flex flex-col gap-gutter-sm">
+          <article data-dept="EE" data-name="hamza tariq 2024-ee-042" class="member-card bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="pickAvatarFor(&#39;Hamza Tariq&#39;)" title="Update profile picture" class="relative w-10 h-10 rounded-full bg-primary text-on-primary font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Hamza Tariq">HT</span>
+                <img data-avatar-img="Hamza Tariq" alt="Hamza Tariq" hidden class="w-full h-full object-cover">
+                <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+              </button>
+              <div>
+                <div class="flex items-center gap-gutter-xs">
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md">Hamza Tariq</h2>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">President</span>
+                </div>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums mt-gutter-xs">2024-EE-042 · 140 pts</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">workspace_premium</span>
+          </article>
+
+          <article data-dept="BMET" data-name="zainab mir 2023-bmet-011" class="member-card bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="pickAvatarFor(&#39;Zainab Mir&#39;)" title="Update profile picture" class="relative w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Zainab Mir">ZM</span>
+                <img data-avatar-img="Zainab Mir" alt="Zainab Mir" hidden class="w-full h-full object-cover">
+                <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+              </button>
+              <div>
+                <div class="flex items-center gap-gutter-xs">
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md">Zainab Mir</h2>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">Vice President</span>
+                </div>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums mt-gutter-xs">2023-BMET-011 · 125 pts</p>
+              </div>
+            </div>
+            <button type="button" onclick="openAssignModal(&#39;Zainab Mir&#39;, &#39;2023-BMET-011&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md active:scale-95 transition-transform">Edit Office</button>
+          </article>
+
+          <article data-dept="BMET" data-name="ayesha tariq 2024-bmet-018" class="member-card bg-tertiary text-on-tertiary border border-tertiary-container rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="pickAvatarFor(&#39;Ayesha Tariq&#39;)" title="Update profile picture" class="relative w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Ayesha Tariq">AT</span>
+                <img data-avatar-img="Ayesha Tariq" alt="Ayesha Tariq" hidden class="w-full h-full object-cover">
+                <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+              </button>
+              <div>
+                <div class="flex items-center gap-gutter-xs">
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md">Ayesha Tariq</h2>
+                  <span id="role-badge-ayesha" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface font-label text-label-md">Student</span>
+                </div>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums mt-gutter-xs">2024-BMET-018 · 85 pts</p>
+              </div>
+            </div>
+            <button type="button" onclick="openAssignModal(&#39;Ayesha Tariq&#39;, &#39;2024-BMET-018&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">Assign Office</button>
+          </article>
+
+          <article data-dept="EE" data-name="usman rathore 2025-ee-109" class="member-card bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="pickAvatarFor(&#39;Usman Rathore&#39;)" title="Update profile picture" class="relative w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Usman Rathore">UR</span>
+                <img data-avatar-img="Usman Rathore" alt="Usman Rathore" hidden class="w-full h-full object-cover">
+                <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+              </button>
+              <div>
+                <div class="flex items-center gap-gutter-xs">
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md">Usman Rathore</h2>
+                  <span data-role-badge="Usman Rathore" class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">Student</span>
+                </div>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums mt-gutter-xs">2025-EE-109 · 60 pts</p>
+              </div>
+            </div>
+            <button type="button" onclick="openAssignModal(&#39;Usman Rathore&#39;, &#39;2025-EE-109&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">Assign Office</button>
+          </article>
+
+          <article data-dept="EE" data-name="bilal abbasi 2024-ee-076" class="member-card bg-tertiary text-on-tertiary border border-tertiary-container rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="pickAvatarFor(&#39;Bilal Abbasi&#39;)" title="Update profile picture" class="relative w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Bilal Abbasi">BA</span>
+                <img data-avatar-img="Bilal Abbasi" alt="Bilal Abbasi" hidden class="w-full h-full object-cover">
+                <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+              </button>
+              <div>
+                <div class="flex items-center gap-gutter-xs">
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md">Bilal Abbasi</h2>
+                  <span data-role-badge="Bilal Abbasi" class="px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md">Student</span>
+                </div>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums mt-gutter-xs">2024-EE-076 · 45 pts</p>
+              </div>
+            </div>
+            <button type="button" onclick="openAssignModal(&#39;Bilal Abbasi&#39;, &#39;2024-EE-076&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">Assign Office</button>
+          </article>
+
+          <div id="dir-empty" hidden class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-lg text-center flex flex-col items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-md text-on-surface-variant" aria-hidden="true">person_search</span>
+            <p data-design-text-token="title-md" class="font-title text-title-md">No members match your search</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Try another name, roll number, or department filter.</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Panel 2: Team & Wings Showcase (Every Office Bearer Has Editable Profile Pic) -->
+      <div id="dir-panel-wings" hidden class="flex flex-col gap-gutter-sm animate-fade-up">
+        <article class="bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" onclick="pickAvatarFor(&#39;Dr. Kamran Rashid&#39;)" title="Update Supervisor photo" class="relative w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+              <span data-avatar-initials="Dr. Kamran Rashid">DK</span>
+              <img data-avatar-img="Dr. Kamran Rashid" alt="Dr. Kamran Rashid" hidden class="w-full h-full object-cover">
+              <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+            </button>
+            <div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">Supervisor</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md mt-gutter-xs">Dr. Kamran Rashid</h2>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Faculty Advisor · Official Remarks</p>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+        </article>
+
+        <article class="bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Core Body &amp; Junior Core</h2>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">Executive</span>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-sm flex items-center gap-gutter-xs">
+              <button type="button" onclick="pickAvatarFor(&#39;Hamza Tariq&#39;)" title="Update President photo" class="relative w-8 h-8 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Hamza Tariq">HT</span>
+                <img data-avatar-img="Hamza Tariq" alt="Hamza Tariq" hidden class="w-full h-full object-cover">
+              </button>
+              <div class="min-w-0">
+                <p class="font-label text-label-md">Hamza Tariq</p>
+                <p class="font-label text-label-md text-on-surface-variant">President</p>
+              </div>
+            </div>
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-sm flex items-center gap-gutter-xs">
+              <button type="button" onclick="pickAvatarFor(&#39;Zainab Mir&#39;)" title="Update VP photo" class="relative w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Zainab Mir">ZM</span>
+                <img data-avatar-img="Zainab Mir" alt="Zainab Mir" hidden class="w-full h-full object-cover">
+              </button>
+              <div class="min-w-0">
+                <p class="font-label text-label-md">Zainab Mir</p>
+                <p class="font-label text-label-md text-on-surface-variant">Vice President</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <article class="bg-tertiary text-on-tertiary border border-tertiary-container rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="pickAvatarFor(&#39;Saad Ahmed&#39;)" title="Update GM Finance photo" class="relative w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Saad Ahmed">SA</span>
+                <img data-avatar-img="Saad Ahmed" alt="Saad Ahmed" hidden class="w-full h-full object-cover">
+                <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+              </button>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md">Finance Wing</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Saad Ahmed (GM Finance) · Budget Vault</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance</span>
+          </article>
+
+          <article class="bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="pickAvatarFor(&#39;Hira Kazmi&#39;)" title="Update General Secretary photo" class="relative w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="Hira Kazmi">HK</span>
+                <img data-avatar-img="Hira Kazmi" alt="Hira Kazmi" hidden class="w-full h-full object-cover">
+                <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+              </button>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md">Secretariat Wing</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Hira Kazmi (General Secretary) · Notices</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+          </article>
+
+          <article class="bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="pickAvatarFor(&#39;M. Kashif&#39;)" title="Update GM Production photo" class="relative w-10 h-10 rounded-full bg-primary text-on-primary font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden">
+                <span data-avatar-initials="M. Kashif">MK</span>
+                <img data-avatar-img="M. Kashif" alt="M. Kashif" hidden class="w-full h-full object-cover">
+                <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-inverse-surface text-primary flex items-center justify-center"><span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span></span>
+              </button>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md">Production &amp; Media Wing</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">M. Kashif (GM Production) · Event Banners</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+          </article>
+        </div>
+      </div>
+      <input id="dir-avatar-file" type="file" accept="image/*" onchange="applyDirAvatar(this)" class="sr-only">
+    </main>
+
+    <!-- 5-Tab Floating Bottom Dock -->
+    <nav aria-label="Primary" class="fixed bottom-4 left-4 right-4 z-40 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant shadow-xl">
+        <a href="../home/HomeDashboard.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Home</span>
+        </a>
+        <a href="../directory/MemberDirectory.html" aria-current="page" class="flex flex-col items-center justify-center py-gutter-xs rounded-full bg-primary text-on-primary">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">groups</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Directory</span>
+        </a>
+        <a href="../events/EventsCheckIn.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_scanner</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Events</span>
+        </a>
+        <a href="../study-vault/StudyVault.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_shared</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Vault</span>
+        </a>
+        <a href="../budget-id/BudgetAndId.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Budget</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Role Assignment Confirmation Modal -->
+  <dialog id="dir-role-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" aria-labelledby="dir-role-title" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="mb-gutter-sm">
+      <h2 id="dir-role-title" data-design-text-token="title-lg" class="font-title text-title-lg">Assign Society Office</h2>
+    </header>
+    <p id="dir-role-desc" data-design-text-token="body-md" class="font-body text-body-md mb-gutter-md">Select an office for this member:</p>
+    <select id="office-select" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-on-surface mb-gutter-lg">
+      <option value="Technical Lead">Technical Lead</option>
+      <option value="BMET Lab Coordinator">BMET Lab Coordinator</option>
+      <option value="Event Secretary">Event Secretary</option>
+      <option value="Media Lead">Media Lead</option>
+    </select>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;dir-role-modal&#39;).close()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface font-label text-label-lg">Cancel</button>
+      <button type="button" onclick="confirmDirAssignment()" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">Confirm Office</button>
+    </footer>
+  </dialog>
+
+  <div id="dir-toast" hidden role="status" aria-live="polite" class="fixed top-4 left-4 right-4 max-w-sm mx-auto bg-inverse-surface text-inverse-on-surface rounded-full px-gutter-lg py-gutter-sm shadow-xl flex items-center gap-gutter-sm z-50">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="dir-toast-text" data-design-text-token="label-md" class="font-label text-label-md">Role updated</span>
+  </div>
+
+  <script>
+    let activeDept = 'all';
+    let selectedMember = '';
+
+    function switchDirView(view) {
+      const isMembers = view === 'members';
+      document.getElementById('view-tab-members').setAttribute('aria-selected', isMembers ? 'true' : 'false');
+      document.getElementById('view-tab-wings').setAttribute('aria-selected', isMembers ? 'false' : 'true');
+      document.getElementById('view-tab-members').className = isMembers
+        ? 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md shadow-sm transition-colors duration-state-change'
+        : 'px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+      document.getElementById('view-tab-wings').className = !isMembers
+        ? 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md shadow-sm transition-colors duration-state-change'
+        : 'px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+      document.getElementById('dir-panel-members').hidden = !isMembers;
+      document.getElementById('dir-panel-wings').hidden = isMembers;
+    }
+
+    function setDeptFilter(dept) {
+      activeDept = dept;
+      ['all', 'EE', 'BMET'].forEach(d => {
+        const btn = document.getElementById('filter-' + d);
+        btn.className = d === dept
+          ? 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md'
+          : 'px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md';
+      });
+      filterDirectory();
+    }
+
+    function filterDirectory() {
+      const q = document.getElementById('dir-search').value.toLowerCase();
+      let visibleCount = 0;
+      document.querySelectorAll('.member-card').forEach(card => {
+        const matchesDept = activeDept === 'all' || card.dataset.dept === activeDept;
+        const matchesQuery = card.dataset.name.includes(q);
+        const show = matchesDept && matchesQuery;
+        card.hidden = !show;
+        if (show) visibleCount++;
+      });
+      const emptyEl = document.getElementById('dir-empty');
+      if (emptyEl) emptyEl.hidden = visibleCount > 0;
+    }
+
+    function openAssignModal(name, roll) {
+      selectedMember = name;
+      document.getElementById('dir-role-desc').textContent = 'Assign an executive office to ' + name + ' (' + roll + ').';
+      document.getElementById('dir-role-modal').showModal();
+    }
+
+    const ebliteSupabase = {
+      url: 'https://uhgwmtahfyjcqlzsstej.supabase.co',
+      key: () => window.EBLITE_SUPABASE_ANON_KEY || localStorage.getItem('eblite_supabase_anon_key') || 'sb_publishable_rZ9bVEmGQZXcg3kDc0jbbw_w7UUjwso',
+      async request(table, method, payload, query) {
+        const k = this.key();
+        if (!k) return null;
+        try {
+          const res = await fetch(this.url + '/rest/v1/' + table + (query || ''), {
+            method: method || 'GET',
+            headers: {
+              apikey: k,
+              Authorization: 'Bearer ' + (localStorage.getItem('eblite_access_token') || k),
+              'Content-Type': 'application/json',
+              Prefer: 'return=representation'
+            },
+            body: payload ? JSON.stringify(payload) : undefined
+          });
+          return res.ok ? await res.json() : null;
+        } catch (e) { return null; }
+      }
+    };
+
+    function confirmDirAssignment() {
+      const office = document.getElementById('office-select').value;
+      document.getElementById('dir-role-modal').close();
+      const badge = document.querySelector('[data-role-badge="' + selectedMember + '"]');
+      if (badge) badge.textContent = office;
+      if (selectedMember === 'Ayesha Tariq') {
+        const ayeshaBadge = document.getElementById('role-badge-ayesha');
+        if (ayeshaBadge) ayeshaBadge.textContent = office;
+      }
+      localStorage.setItem('eblite_role_' + selectedMember, office);
+      ebliteSupabase.request('profiles', 'PATCH', { office_role: office }, '?full_name=eq.' + encodeURIComponent(selectedMember));
+      const toast = document.getElementById('dir-toast');
+      document.getElementById('dir-toast-text').textContent = selectedMember + ' assigned as ' + office;
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 3000);
+    }
+
+    let avatarTargetName = '';
+    function pickAvatarFor(name) {
+      avatarTargetName = name;
+      document.getElementById('dir-avatar-file').click();
+    }
+
+    function setAvatarUI(name, dataUrl) {
+      document.querySelectorAll('[data-avatar-img="' + name + '"]').forEach((img) => {
+        img.src = dataUrl;
+        img.hidden = false;
+      });
+      document.querySelectorAll('[data-avatar-initials="' + name + '"]').forEach((el) => {
+        el.hidden = true;
+      });
+    }
+
+    function applyDirAvatar(input) {
+      const file = input.files && input.files[0];
+      if (!file || !avatarTargetName) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const url = e.target.result;
+        setAvatarUI(avatarTargetName, url);
+        localStorage.setItem('eblite_avatar_' + avatarTargetName, url);
+        if (avatarTargetName === 'Hamza Tariq') localStorage.setItem('eblite_my_avatar', url);
+        ebliteSupabase.request('profiles', 'PATCH', { avatar_url: url }, '?full_name=eq.' + encodeURIComponent(avatarTargetName));
+        const toast = document.getElementById('dir-toast');
+        document.getElementById('dir-toast-text').textContent = 'Updated photo for ' + avatarTargetName;
+        toast.hidden = false;
+        setTimeout(() => { toast.hidden = true; }, 3000);
+      };
+      reader.readAsDataURL(file);
+      input.value = '';
+    }
+
+    function updateLiveDirectoryCounts(rowsOverride) {
+      const cards = document.querySelectorAll('.member-card');
+      let total = cards.length;
+      let ee = 0;
+      let bmet = 0;
+      if (Array.isArray(rowsOverride) && rowsOverride.length) {
+        total = rowsOverride.length;
+        ee = rowsOverride.filter((r) => (r.department || r.dept) === 'EE').length;
+        bmet = rowsOverride.filter((r) => (r.department || r.dept) === 'BMET').length;
+      } else {
+        cards.forEach((c) => {
+          if (c.dataset.dept === 'EE') ee += 1;
+          else if (c.dataset.dept === 'BMET') bmet += 1;
+        });
+      }
+      const headerBadge = document.getElementById('dir-header-count');
+      const tabCount = document.getElementById('dir-tab-count');
+      const fAll = document.getElementById('filter-all');
+      const fEe = document.getElementById('filter-EE');
+      const fBmet = document.getElementById('filter-BMET');
+      if (headerBadge) headerBadge.textContent = total + ' Registered';
+      if (tabCount) tabCount.textContent = String(total);
+      if (fAll) fAll.textContent = 'All (' + total + ')';
+      if (fEe) fEe.textContent = 'EE (' + ee + ')';
+      if (fBmet) fBmet.textContent = 'BMET (' + bmet + ')';
+    }
+
+    (function hydrateDirectoryFromSupabase() {
+      try {
+        const localUsers = JSON.parse(localStorage.getItem('eblite_registered_users') || 'null');
+        if (Array.isArray(localUsers) && localUsers.length > 5) {
+          const list = document.getElementById('directory-list');
+          const empty = document.getElementById('dir-empty');
+          localUsers.slice(5).forEach((u) => {
+            const initials = (u.name || 'NM').split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+            const art = document.createElement('article');
+            art.dataset.dept = u.dept || 'EE';
+            art.dataset.name = ((u.name || '') + ' ' + (u.roll || '')).toLowerCase();
+            art.className = 'member-card bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm';
+            art.innerHTML = '<div class="flex items-center gap-gutter-sm"><button type="button" onclick="pickAvatarFor(\'' + (u.name || 'Member').replace(/'/g, '') + '\')" class="relative w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container font-headline text-title-md flex items-center justify-center shrink-0 overflow-hidden"><span data-avatar-initials="' + (u.name || '').replace(/"/g, '&quot;') + '">' + initials + '</span><img data-avatar-img="' + (u.name || '').replace(/"/g, '&quot;') + '" hidden class="w-full h-full object-cover"></button><div><div class="flex items-center gap-gutter-xs"><h2 class="font-title text-title-md">' + (u.name || 'New Member').replace(/</g, '&lt;') + '</h2><span data-role-badge="' + (u.name || '').replace(/"/g, '&quot;') + '" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface font-label text-label-md">' + (u.role || 'Student') + '</span></div><p class="font-mono text-mono-md tabular-nums mt-gutter-xs">' + (u.roll || '2025-EE-001') + ' · ' + (u.points || 10) + ' pts</p></div></div><button type="button" onclick="openAssignModal(\'' + (u.name || '').replace(/'/g, '') + '\', \'' + (u.roll || '') + '\')" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">Assign Office</button>';
+            if (list && empty) list.insertBefore(art, empty);
+          });
+          updateLiveDirectoryCounts(localUsers);
+        } else {
+          updateLiveDirectoryCounts();
+        }
+      } catch (e) { updateLiveDirectoryCounts(); }
+
+      document.querySelectorAll('[data-avatar-img]').forEach((img) => {
+        const name = img.getAttribute('data-avatar-img');
+        const saved = localStorage.getItem('eblite_avatar_' + name) || (name === 'Hamza Tariq' ? localStorage.getItem('eblite_my_avatar') : null);
+        if (saved) setAvatarUI(name, saved);
+      });
+      ebliteSupabase.request('profiles', 'GET', null, '?select=full_name,roll_number,department,office_role,points&order=points.desc').then((rows) => {
+        if (Array.isArray(rows) && rows.length) {
+          localStorage.setItem('eblite_directory_cache', JSON.stringify(rows));
+          updateLiveDirectoryCounts(rows);
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

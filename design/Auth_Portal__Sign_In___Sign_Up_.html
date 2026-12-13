@@ -1,0 +1,652 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eblite Society Portal — Sign In &amp; Sign Up</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f11dded9d81d99cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-grey': '#E5E7EB',
+        'vibrant-yellow': '#FACC15',
+        'active-amber': '#EAB308',
+        'soft-yellow': '#FEF9C3',
+        'lavender-soft': '#EDE9FE',
+        'lavender-accent': '#DDD6FE',
+        'peach-soft': '#FFEDD5',
+        'peach-accent': '#FDBA74',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'primary': '#FACC15',
+        'on-primary': '#231B00',
+        'primary-container': '#FEF9C3',
+        'on-primary-container': '#3C2F00',
+        'secondary': '#EDE9FE',
+        'on-secondary': '#1B1735',
+        'secondary-container': '#DDD6FE',
+        'on-secondary-container': '#302C4B',
+        'tertiary': '#FFEDD5',
+        'on-tertiary': '#2C1600',
+        'tertiary-container': '#FDBA74',
+        'on-tertiary-container': '#492900',
+        'surface': '#E5E7EB',
+        'on-surface': '#191C1F',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF1F5',
+        'surface-container': '#E0E2E6',
+        'surface-container-high': '#C4C7CA',
+        'on-surface-variant': '#44474A',
+        'outline': '#74777B',
+        'outline-variant': '#C4C7CA',
+        'inverse-surface': '#191C1F',
+        'inverse-on-surface': '#EFF1F5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes ecgPulse {
+      0% { stroke-dashoffset: 120; }
+      50% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -120; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 0.45; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes springIn {
+      0% { opacity: 0; transform: scale(0.94) translateY(8px); }
+      70% { opacity: 1; transform: scale(1.01) translateY(-1px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .ecg-trace {
+      stroke-dasharray: 120;
+      animation: ecgPulse 2.4s linear infinite;
+    }
+    .circuit-node {
+      animation: nodeGlow 1.8s ease-in-out infinite;
+    }
+    .animate-fade-up {
+      animation: fadeUp 320ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .delay-1 { animation-delay: 50ms; }
+    .delay-2 { animation-delay: 100ms; }
+    .delay-3 { animation-delay: 150ms; }
+    dialog[open] {
+      animation: springIn 260ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ecg-trace, .circuit-node, .animate-fade-up, dialog[open] { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <!-- Brand Hero Card -->
+    <header class="bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md">
+          <!-- Animated EBLITE SVG Logo: Circuit Lightning + ECG Heartbeat -->
+          <div class="w-14 h-14 rounded-lg bg-inverse-surface flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+            <svg viewBox="0 0 48 48" class="w-11 h-11" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="4" width="40" height="40" rx="10" stroke="#FACC15" stroke-width="1.75" stroke-opacity="0.35"></rect>
+              <!-- Electrical Lightning / Circuit Trace -->
+              <path d="M25 8L17 22H24L21 34L31 19H24L25 8Z" fill="#FACC15" fill-opacity="0.22" stroke="#FACC15" stroke-width="1.8" stroke-linejoin="round"></path>
+              <!-- Biomedical ECG Heartbeat Waveform -->
+              <path class="ecg-trace" d="M6 28H14L17 21L21 35L25 18L29 30L32 26H42" stroke="#DDD6FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+              <!-- Glowing Circuit Nodes -->
+              <circle class="circuit-node" cx="10" cy="12" r="2.2" fill="#FACC15" style="transform-box: fill-box; transform-origin: center;"></circle>
+              <circle class="circuit-node" cx="38" cy="36" r="2.2" fill="#FDBA74" style="transform-box: fill-box; transform-origin: center; animation-delay: 0.9s;"></circle>
+            </svg>
+          </div>
+          <div>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-balance">Eblite Society Portal</h1>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-primary-container">EE &amp; BMET Joint Society · UAJK</p>
+          </div>
+        </div>
+        <span id="auth-live-total" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-mono text-mono-md tabular-nums">5 Live</span>
+      </div>
+
+      <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-primary">
+        <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-primary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_done</span>
+          <span data-design-text-token="label-md">Supabase Sync Active</span>
+        </span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-primary-container">uhgwmtahfyjcqlzsstej</span>
+      </div>
+    </header>
+
+    <!-- Install App + Continue to Web Action Bar -->
+    <section aria-label="App access options" class="grid grid-cols-2 gap-gutter-sm">
+      <button type="button" onclick="handleInstallApp()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-xl bg-primary text-on-primary hover:bg-active-amber active:scale-95 transition-colors duration-state-change shadow-sm">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">install_mobile</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Install App</span>
+      </button>
+      <a href="../home/HomeDashboard.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-xl bg-secondary text-on-secondary border border-secondary-container hover:bg-secondary-container active:scale-95 transition-colors duration-state-change shadow-sm">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">language</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Continue to Web</span>
+      </a>
+    </section>
+
+    <!-- Main Auth Card -->
+    <main class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-lg">
+
+      <!-- Sign In / Sign Up Segmented Tabs -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+        <div role="tablist" aria-label="Authentication mode" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-low border border-outline-variant">
+          <button role="tab" id="tab-signin" aria-selected="true" aria-controls="panel-signin" tabindex="0" onclick="switchAuthTab(&#39;signin&#39;)" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign In</span>
+          </button>
+          <button role="tab" id="tab-signup" aria-selected="false" aria-controls="panel-signup" tabindex="-1" onclick="switchAuthTab(&#39;signup&#39;)" class="px-gutter-md py-gutter-sm rounded-full text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Register / Claim Role</span>
+          </button>
+        </div>
+
+        <!-- Sign In Panel -->
+        <section role="tabpanel" id="panel-signin" aria-labelledby="tab-signin" tabindex="0" class="mt-gutter-lg flex flex-col gap-gutter-md">
+          <div class="bg-secondary text-on-secondary border border-secondary-container rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">verified_user</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">Sign in with Email or Roll Number. President &amp; Vice President require 13-digit CNIC verification.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Sign in role">
+            <button type="button" onclick="selectSignInRole(&#39;student&#39;)" id="signin-role-student" class="si-role-btn px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">Student</button>
+            <button type="button" onclick="selectSignInRole(&#39;president&#39;)" id="signin-role-president" class="si-role-btn px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md">President</button>
+            <button type="button" onclick="selectSignInRole(&#39;vp&#39;)" id="signin-role-vp" class="si-role-btn px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md">Vice President</button>
+            <button type="button" onclick="selectSignInRole(&#39;supervisor&#39;)" id="signin-role-supervisor" class="si-role-btn px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md">Supervisor</button>
+          </div>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Roll Number or Email</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant text-title-md pointer-events-none">badge</span>
+              <input id="signin-id" type="text" value="2024-EE-042" placeholder="2024-EE-042 or email@uajk.edu.pk" class="w-full rounded-md bg-surface-container-low border border-outline-variant pl-10 pr-gutter-md py-gutter-md font-mono text-mono-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant text-title-md pointer-events-none">lock</span>
+              <input id="signin-password" type="password" value="••••••••••" placeholder="Enter your password" class="w-full rounded-md bg-surface-container-low border border-outline-variant pl-10 pr-12 py-gutter-md font-body text-body-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+              <button type="button" onclick="togglePassword()" aria-label="Toggle password visibility" class="absolute right-gutter-sm w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                <span id="pw-eye-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <!-- Sign-In 13-Digit CNIC Gate (President & Vice President) -->
+          <div id="signin-cnic-gate" hidden class="bg-tertiary text-on-tertiary border border-tertiary-container rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md">13-Digit CNIC Verification Gate</span>
+              <span id="signin-cnic-counter" class="font-mono text-mono-md tabular-nums">0/13</span>
+            </div>
+            <input id="signin-cnic-input" type="tel" inputmode="numeric" maxlength="13" oninput="updateSignInCnicCounter()" placeholder="8220312345671 (13 digits)" class="w-full rounded-md bg-surface-container-lowest border border-tertiary-container px-gutter-md py-gutter-sm font-mono text-mono-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+          </div>
+
+          <button type="button" onclick="submitSignIn()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="mt-gutter-xs w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary hover:bg-active-amber active:scale-95 transition-all duration-state-change ease-state-change shadow-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign In to EBLITE</span>
+          </button>
+        </section>
+
+        <!-- Register / Claim Role Panel -->
+        <section role="tabpanel" id="panel-signup" aria-labelledby="tab-signup" tabindex="0" hidden class="mt-gutter-lg flex flex-col gap-gutter-md">
+
+          <!-- 3 Executive Role Sections + Student Member Default -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Register or Claim Role</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-secondary text-on-secondary">Default: Student</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <button type="button" onclick="selectRole(&#39;student&#39;)" id="role-student" class="role-btn p-gutter-md rounded-lg border-2 border-primary bg-primary-container text-on-primary-container text-left flex flex-col gap-gutter-xs active:scale-95 transition-all">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+                  <span id="auth-student-count" class="font-mono text-mono-md tabular-nums">5 Live</span>
+                </div>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Student Member</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Auto Roll Prefix</span>
+              </button>
+
+              <button type="button" onclick="selectRole(&#39;president&#39;)" id="role-president" class="role-btn p-gutter-md rounded-lg border border-outline-variant bg-tertiary text-on-tertiary text-left flex flex-col gap-gutter-xs active:scale-95 transition-all">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">workspace_premium</span>
+                  <span class="font-mono text-mono-md">01</span>
+                </div>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">1. President</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Supreme Claim</span>
+              </button>
+
+              <button type="button" onclick="selectRole(&#39;vp&#39;)" id="role-vp" class="role-btn p-gutter-md rounded-lg border border-outline-variant bg-secondary text-on-secondary text-left flex flex-col gap-gutter-xs active:scale-95 transition-all">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+                  <span class="font-mono text-mono-md">02</span>
+                </div>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">2. Vice President</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Dir Assigned + CNIC</span>
+              </button>
+
+              <button type="button" onclick="selectRole(&#39;supervisor&#39;)" id="role-supervisor" class="role-btn p-gutter-md rounded-lg border border-outline-variant bg-surface-container-low text-on-surface text-left flex flex-col gap-gutter-xs active:scale-95 transition-all">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">fact_check</span>
+                  <span class="font-mono text-mono-md">03</span>
+                </div>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">3. Supervisor</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Faculty Claim</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Role-Specific Guidance Banner -->
+          <div id="role-info-president" hidden class="bg-primary-container text-on-primary-container border border-primary rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-lg">Single Supreme President Claim</span>
+              <span id="president-claim-status" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface font-mono text-mono-md">Claimed: Hamza Tariq</span>
+            </div>
+            <p class="font-body text-body-md">Only 1 active President account may be claimed. Requires 13-digit CNIC and President Verification Code.</p>
+          </div>
+
+          <div id="role-info-vp" hidden class="bg-secondary text-on-secondary border border-secondary-container rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">Vice President Assignment &amp; CNIC Gate</span>
+            <p class="font-body text-body-md">The President assigns Vice President in the Member Directory. Register or sign in here with your 13-digit CNIC verification.</p>
+          </div>
+
+          <div id="role-info-supervisor" hidden class="bg-surface-container-low text-on-surface border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">Faculty Supervisor Registration / Claim</span>
+            <p class="font-body text-body-md">For UAJK EE / BMET faculty advisor to post official remarks and oversee society governance.</p>
+          </div>
+
+          <!-- Full Name -->
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Full Name</span>
+            <input id="signup-name" type="text" placeholder="Ayesha Tariq" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-md font-body text-body-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+          </label>
+
+          <!-- Batch Year + Department Auto-Prefixing -->
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label id="batch-year-wrap" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Batch Year</span>
+              <select id="batch-year" onchange="updateRollPrefix()" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024" selected>2024</option>
+                <option value="2023">2023</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Department</span>
+              <select id="dept-code" onchange="updateRollPrefix()" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+                <option value="EE">EE (Electrical)</option>
+                <option value="BMET">BMET (Biomedical)</option>
+              </select>
+            </label>
+          </div>
+
+          <!-- Faculty Designation (Supervisor Only) -->
+          <label id="supervisor-designation-wrap" hidden class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Faculty Designation</span>
+            <input id="supervisor-designation" type="text" placeholder="Assistant Professor / Faculty Advisor" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-md font-body text-body-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+          </label>
+
+          <!-- Roll Number with Auto-Prefix (Student / VP) -->
+          <label id="roll-wrap" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Roll Number (Auto-Prefixed)</span>
+            <input id="roll-input" type="text" value="2024-EE-018" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Format: {YEAR}-EE-### or {YEAR}-BMET-###</span>
+          </label>
+
+          <!-- 13-Digit CNIC Verification Gate (President, VP & Supervisor) -->
+          <div id="cnic-gate" hidden class="bg-tertiary text-on-tertiary border border-tertiary-container rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shield_person</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">13-Digit CNIC Verification Gate</span>
+              </div>
+              <span id="cnic-counter" class="font-mono text-mono-md tabular-nums">0/13</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md">Required for President, Vice President &amp; Supervisor verification.</p>
+            <input id="cnic-input" type="tel" inputmode="numeric" maxlength="13" oninput="updateCnicCounter()" placeholder="8220312345671 (13 digits, no dashes)" class="mt-gutter-xs w-full rounded-md bg-surface-container-lowest border border-tertiary-container px-gutter-md py-gutter-sm font-mono text-mono-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+          </div>
+
+          <!-- Executive / Supervisor Verification Code (President & Supervisor) -->
+          <label id="role-code-wrap" hidden class="flex flex-col gap-gutter-xs">
+            <span id="role-code-label" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">President Verification Code</span>
+            <input id="role-code-input" type="password" placeholder="Enter society claim code" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface focus:border-on-surface focus:ring-2 focus:ring-primary">
+          </label>
+
+          <button id="signup-submit-btn" type="button" onclick="submitSignup()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-gutter-xs w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary hover:bg-active-amber active:scale-95 transition-all duration-state-change ease-state-change shadow-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Create Student Account</span>
+          </button>
+        </section>
+      </div>
+    </main>
+
+    <!-- Zero-Storage Note -->
+    <footer class="bg-surface-container-low border border-outline-variant rounded-xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">database</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Zero-storage architecture · External URLs only</span>
+      </div>
+      <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface">v2.4</span>
+    </footer>
+  </div>
+
+  <!-- iOS / Mobile Install Guide Modal -->
+  <dialog id="ios-install-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="ios-install-title" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-sm mb-gutter-md">
+      <div>
+        <h2 id="ios-install-title" data-design-text-token="title-lg" class="font-title text-title-lg">Install Eblite Society Portal</h2>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">iOS Safari &amp; Mobile Quick Guide</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;ios-install-modal&#39;).close()" aria-label="Close dialog" class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+      <div class="bg-secondary text-on-secondary border border-secondary-container rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">ios_share</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md">1. Tap the <strong>Share</strong> icon in your browser bar.</p>
+      </div>
+      <div class="bg-primary-container text-on-primary-container border border-primary rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">add_box</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md">2. Scroll down and tap <strong>Add to Home Screen</strong>.</p>
+      </div>
+      <div class="bg-tertiary text-on-tertiary border border-tertiary-container rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">bolt</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md">3. Launch Eblite Society Portal directly from your home screen.</p>
+      </div>
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;ios-install-modal&#39;).close()" class="w-full py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">Got it</button>
+    </footer>
+  </dialog>
+
+  <!-- Toast Banner -->
+  <div id="auth-toast" hidden role="status" aria-live="polite" class="fixed bottom-6 left-4 right-4 max-w-sm mx-auto bg-inverse-surface text-inverse-on-surface rounded-full px-gutter-lg py-gutter-md shadow-xl flex items-center justify-between gap-gutter-sm z-50">
+    <span id="auth-toast-text" data-design-text-token="label-md" class="font-label text-label-md">Account verified!</span>
+    <a href="../home/HomeDashboard.html" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">Enter App</a>
+  </div>
+
+  <script>
+    let currentRole = 'student';
+    let signInRole = 'student';
+    let deferredInstallPrompt = null;
+    let toastTimer = null;
+
+    function showAuthToast(msg) {
+      const toast = document.getElementById('auth-toast');
+      document.getElementById('auth-toast-text').textContent = msg;
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toast.hidden = true; }, 4000);
+    }
+
+    function togglePassword() {
+      const input = document.getElementById('signin-password');
+      const icon = document.getElementById('pw-eye-icon');
+      const isHidden = input.type === 'password';
+      input.type = isHidden ? 'text' : 'password';
+      icon.textContent = isHidden ? 'visibility_off' : 'visibility';
+    }
+
+    function updateCnicCounter() {
+      const input = document.getElementById('cnic-input');
+      input.value = input.value.replace(/\D/g, '').slice(0, 13);
+      const len = input.value.length;
+      document.getElementById('cnic-counter').textContent = len === 13 ? '13/13 Verified ✓' : (len + '/13');
+    }
+
+    function updateSignInCnicCounter() {
+      const input = document.getElementById('signin-cnic-input');
+      input.value = input.value.replace(/\D/g, '').slice(0, 13);
+      const len = input.value.length;
+      document.getElementById('signin-cnic-counter').textContent = len === 13 ? '13/13 Verified ✓' : (len + '/13');
+    }
+
+    function selectSignInRole(role) {
+      signInRole = role;
+      ['student', 'president', 'vp', 'supervisor'].forEach((r) => {
+        const btn = document.getElementById('signin-role-' + r);
+        btn.className = r === role
+          ? 'si-role-btn px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md'
+          : 'si-role-btn px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md';
+      });
+      document.getElementById('signin-cnic-gate').hidden = !(role === 'president' || role === 'vp');
+    }
+
+    function submitSignIn() {
+      const cnic = document.getElementById('signin-cnic-input').value.trim();
+      if ((signInRole === 'president' || signInRole === 'vp') && !/^\d{13}$/.test(cnic)) {
+        showAuthToast('Enter your 13-digit CNIC to sign in as ' + signInRole.toUpperCase() + '.');
+        return;
+      }
+      window.location.href = '../home/HomeDashboard.html';
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
+
+    async function handleInstallApp() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        showAuthToast(choice.outcome === 'accepted' ? 'Eblite Society Portal installed!' : 'Install dismissed — use Continue to Web anytime.');
+        return;
+      }
+      document.getElementById('ios-install-modal').showModal();
+    }
+
+    function switchAuthTab(mode) {
+      const isSignIn = mode === 'signin';
+      document.getElementById('tab-signin').setAttribute('aria-selected', isSignIn ? 'true' : 'false');
+      document.getElementById('tab-signup').setAttribute('aria-selected', isSignIn ? 'false' : 'true');
+      document.getElementById('tab-signin').className = isSignIn
+        ? 'px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm transition-colors duration-state-change ease-state-change'
+        : 'px-gutter-lg py-gutter-sm rounded-full text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change';
+      document.getElementById('tab-signup').className = !isSignIn
+        ? 'px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm transition-colors duration-state-change ease-state-change'
+        : 'px-gutter-md py-gutter-sm rounded-full text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change';
+      document.getElementById('panel-signin').hidden = !isSignIn;
+      document.getElementById('panel-signup').hidden = isSignIn;
+    }
+
+    function selectRole(role) {
+      currentRole = role;
+      const styles = {
+        student: 'bg-primary-container text-on-primary-container',
+        president: 'bg-tertiary text-on-tertiary',
+        vp: 'bg-secondary text-on-secondary',
+        supervisor: 'bg-surface-container-low text-on-surface'
+      };
+      ['student', 'president', 'vp', 'supervisor'].forEach(r => {
+        const el = document.getElementById('role-' + r);
+        const active = r === role;
+        el.className = 'role-btn p-gutter-md rounded-lg text-left flex flex-col gap-gutter-xs active:scale-95 transition-all ' + styles[r] + (active ? ' border-2 border-primary shadow-sm' : ' border border-outline-variant');
+      });
+      document.getElementById('role-info-president').hidden = role !== 'president';
+      document.getElementById('role-info-vp').hidden = role !== 'vp';
+      document.getElementById('role-info-supervisor').hidden = role !== 'supervisor';
+      document.getElementById('supervisor-designation-wrap').hidden = role !== 'supervisor';
+      document.getElementById('batch-year-wrap').hidden = role === 'supervisor';
+      document.getElementById('roll-wrap').hidden = role === 'supervisor';
+      document.getElementById('cnic-gate').hidden = role === 'student';
+      document.getElementById('role-code-wrap').hidden = !(role === 'president' || role === 'supervisor');
+      document.getElementById('role-code-label').textContent = role === 'president' ? 'President Verification Code' : 'Supervisor Verification Code';
+      const labels = {
+        student: 'Create Student Account',
+        president: 'Claim President Office',
+        vp: 'Register Vice President',
+        supervisor: 'Register / Claim Supervisor'
+      };
+      document.getElementById('signup-submit-btn').querySelector('span').textContent = labels[role];
+    }
+
+    function updateRollPrefix() {
+      const year = document.getElementById('batch-year').value;
+      const dept = document.getElementById('dept-code').value;
+      const input = document.getElementById('roll-input');
+      const suffix = (input.value.split('-')[2] || '018').replace(/[^0-9]/g, '') || '018';
+      input.value = year + '-' + dept + '-' + suffix;
+    }
+
+    function getRegisteredUsers() {
+      try {
+        const raw = JSON.parse(localStorage.getItem('eblite_registered_users') || 'null');
+        if (Array.isArray(raw) && raw.length) return raw;
+      } catch (e) {}
+      return [
+        { name: 'Hamza Tariq', roll: '2024-EE-042', dept: 'EE', role: 'President', points: 140 },
+        { name: 'Zainab Mir', roll: '2023-BMET-011', dept: 'BMET', role: 'Vice President', points: 125 },
+        { name: 'Ayesha Tariq', roll: '2024-BMET-018', dept: 'BMET', role: 'Student', points: 85 },
+        { name: 'Usman Rathore', roll: '2025-EE-109', dept: 'EE', role: 'Student', points: 60 },
+        { name: 'Bilal Abbasi', roll: '2024-EE-076', dept: 'EE', role: 'Student', points: 45 }
+      ];
+    }
+
+    function refreshAuthLiveCounts(totalOverride) {
+      const total = typeof totalOverride === 'number' ? totalOverride : getRegisteredUsers().length;
+      const h = document.getElementById('auth-live-total');
+      const s = document.getElementById('auth-student-count');
+      if (h) h.textContent = total + ' Live';
+      if (s) s.textContent = total + ' Live';
+    }
+
+    const ebliteSupabase = {
+      url: 'https://uhgwmtahfyjcqlzsstej.supabase.co',
+      key: () => window.EBLITE_SUPABASE_ANON_KEY || localStorage.getItem('eblite_supabase_anon_key') || 'sb_publishable_rZ9bVEmGQZXcg3kDc0jbbw_w7UUjwso',
+      async request(table, method, payload, query) {
+        const k = this.key();
+        if (!k) return null;
+        try {
+          const res = await fetch(this.url + '/rest/v1/' + table + (query || ''), {
+            method: method || 'GET',
+            headers: {
+              apikey: k,
+              Authorization: 'Bearer ' + (localStorage.getItem('eblite_access_token') || k),
+              'Content-Type': 'application/json',
+              Prefer: 'return=representation'
+            },
+            body: payload ? JSON.stringify(payload) : undefined
+          });
+          return res.ok ? await res.json() : null;
+        } catch (e) { return null; }
+      }
+    };
+
+    function submitSignup() {
+      const cnic = document.getElementById('cnic-input').value.trim();
+      const code = document.getElementById('role-code-input').value.trim();
+      if (currentRole !== 'student' && !/^\d{13}$/.test(cnic)) {
+        showAuthToast('Enter a valid 13-digit CNIC for ' + currentRole.toUpperCase() + ' verification.');
+        return;
+      }
+      if ((currentRole === 'president' || currentRole === 'supervisor') && !code) {
+        showAuthToast('Enter the ' + currentRole + ' verification code.');
+        return;
+      }
+      const fullName = document.getElementById('signup-name').value.trim() || 'New Member';
+      const dept = document.getElementById('dept-code').value || 'EE';
+      const roll = currentRole === 'supervisor' ? 'FACULTY' : document.getElementById('roll-input').value;
+      const officeRole = currentRole === 'student' ? 'Student' : currentRole.toUpperCase();
+      const users = getRegisteredUsers();
+      users.push({ name: fullName, roll, dept, role: officeRole, points: 10 });
+      localStorage.setItem('eblite_registered_users', JSON.stringify(users));
+      ebliteSupabase.request('profiles', 'POST', { full_name: fullName, roll_number: roll, department: dept, office_role: officeRole, points: 10 });
+      refreshAuthLiveCounts(users.length);
+      if (currentRole === 'president') {
+        document.getElementById('president-claim-status').textContent = 'Claimed: ' + fullName;
+      }
+      showAuthToast('Verified ' + currentRole.toUpperCase() + ' (' + roll + ') · ' + users.length + ' total users');
+    }
+
+    refreshAuthLiveCounts();
+    ebliteSupabase.request('profiles', 'GET', null, '?select=id').then((rows) => {
+      if (Array.isArray(rows) && rows.length) refreshAuthLiveCounts(rows.length);
+    });
+  </script>
+
+
+</body></html>

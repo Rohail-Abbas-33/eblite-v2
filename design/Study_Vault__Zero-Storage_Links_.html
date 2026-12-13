@@ -1,0 +1,394 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EBLITE Society — Study Vault (Zero-Storage Links)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f11dded9d81d99cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-grey': '#E5E7EB',
+        'vibrant-yellow': '#FACC15',
+        'active-amber': '#EAB308',
+        'soft-yellow': '#FEF9C3',
+        'lavender-soft': '#EDE9FE',
+        'lavender-accent': '#DDD6FE',
+        'peach-soft': '#FFEDD5',
+        'peach-accent': '#FDBA74',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'primary': '#FACC15',
+        'on-primary': '#231B00',
+        'primary-container': '#FEF9C3',
+        'on-primary-container': '#3C2F00',
+        'secondary': '#EDE9FE',
+        'on-secondary': '#1B1735',
+        'secondary-container': '#DDD6FE',
+        'on-secondary-container': '#302C4B',
+        'tertiary': '#FFEDD5',
+        'on-tertiary': '#2C1600',
+        'tertiary-container': '#FDBA74',
+        'on-tertiary-container': '#492900',
+        'surface': '#E5E7EB',
+        'on-surface': '#191C1F',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF1F5',
+        'surface-container': '#E0E2E6',
+        'surface-container-high': '#C4C7CA',
+        'on-surface-variant': '#44474A',
+        'outline': '#74777B',
+        'outline-variant': '#C4C7CA',
+        'inverse-surface': '#191C1F',
+        'inverse-on-surface': '#EFF1F5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes ecgPulse { 0% { stroke-dashoffset: 120; } 50% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -120; } }
+    @keyframes nodeGlow { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.12); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes springIn { 0% { opacity: 0; transform: scale(0.94) translateY(8px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+    .ecg-trace { stroke-dasharray: 120; animation: ecgPulse 2.4s linear infinite; }
+    .circuit-node { animation: nodeGlow 1.8s ease-in-out infinite; }
+    .animate-fade-up { animation: fadeUp 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+    dialog[open] { animation: springIn 260ms cubic-bezier(0.2, 0, 0, 1) both; }
+    @media (prefers-reduced-motion: reduce) { .ecg-trace, .circuit-node, .animate-fade-up, dialog[open] { animation: none; } }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col">
+
+    <!-- Shared App Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-lg bg-inverse-surface text-inverse-on-surface rounded-b-xl flex flex-col gap-gutter-md shadow-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-lg bg-surface-container-lowest/10 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 48 48" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M25 8L17 22H24L21 34L31 19H24L25 8Z" fill="#FACC15" fill-opacity="0.25" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"></path>
+              <path class="ecg-trace" d="M6 28H14L17 21L21 35L25 18L29 30L32 26H42" stroke="#DDD6FE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle class="circuit-node" cx="10" cy="12" r="2.2" fill="#FACC15" style="transform-box: fill-box; transform-origin: center;"></circle>
+              <circle class="circuit-node" cx="38" cy="36" r="2.2" fill="#FDBA74" style="transform-box: fill-box; transform-origin: center; animation-delay: 0.9s;"></circle>
+            </svg>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-inverse-on-surface">EBLITE SOCIETY</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-primary">UAJK · EE &amp; BMET</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary text-on-secondary font-label text-label-md">0 MB Bloat</span>
+          <a href="../auth/AuthPortal.html" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">President</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg pb-28 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md">Study Vault</h1>
+        <button type="button" onclick="document.getElementById(&#39;add-link-modal&#39;).showModal()" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload</span>
+          <span>Upload</span>
+        </button>
+      </div>
+
+      <!-- Zero-Storage Guarantee Banner -->
+      <section class="bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-md flex items-center gap-gutter-sm animate-fade-up">
+        <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">cloud_off</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md">Upload from device (zero-bloat preview) or paste Drive, GitHub, and lab manual URLs—plus direct download.</p>
+      </section>
+
+      <!-- Department Filter Chips -->
+      <div class="flex flex-wrap items-center gap-gutter-xs">
+        <button type="button" onclick="filterVault(&#39;all&#39;)" id="vault-filter-all" class="vault-filter px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">All (3)</button>
+        <button type="button" onclick="filterVault(&#39;EE&#39;)" id="vault-filter-EE" class="vault-filter px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md active:scale-95 transition-transform">EE</button>
+        <button type="button" onclick="filterVault(&#39;BMET&#39;)" id="vault-filter-BMET" class="vault-filter px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md active:scale-95 transition-transform">BMET</button>
+        <button type="button" onclick="filterVault(&#39;Shared&#39;)" id="vault-filter-Shared" class="vault-filter px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md active:scale-95 transition-transform">Shared</button>
+      </div>
+
+      <!-- Resource Cards -->
+      <section id="vault-list" class="flex flex-col gap-gutter-sm">
+        <article data-dept="EE" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="vault-card bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md">Power Electronics Lab Pack</h2>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">EE · Semester 6 · External Drive</p>
+            </div>
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">folder_shared</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md">Proteus &amp; Simulink circuit files, thyristor lab manuals, and past UAJK papers.</p>
+          <footer class="flex items-center justify-between gap-gutter-xs pt-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">drive.google.com/...</span>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="showVaultToast(&#39;Downloading Power Electronics Lab Pack...&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                <span>Download</span>
+              </button>
+              <button type="button" onclick="showVaultToast(&#39;Opening external Drive folder...&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">Open</button>
+            </div>
+          </footer>
+        </article>
+
+        <article data-dept="BMET" class="vault-card bg-tertiary text-on-tertiary border border-tertiary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md">Biomedical Instrumentation Notes</h2>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">BMET · Semester 5 · Notion / Drive</p>
+            </div>
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">ecg_heart</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md">ECG amplifier schematics, SpO2 sensor datasheets, and clinical calibration checklists.</p>
+          <footer class="flex items-center justify-between gap-gutter-xs pt-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">docs.google.com/...</span>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="showVaultToast(&#39;Downloading Biomedical Notes...&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                <span>Download</span>
+              </button>
+              <button type="button" onclick="showVaultToast(&#39;Opening external BMET notes...&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">Open</button>
+            </div>
+          </footer>
+        </article>
+
+        <article data-dept="Shared" class="vault-card bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md">Signals &amp; Systems MATLAB Repo</h2>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">EE &amp; BMET · Shared · GitHub</p>
+            </div>
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">code</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md">Fourier transform scripts and digital filter lab templates.</p>
+          <footer class="flex items-center justify-between gap-gutter-xs pt-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">github.com/eblite-uajk</span>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="showVaultToast(&#39;Downloading MATLAB Repo archive...&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md inline-flex items-center gap-gutter-xs active:scale-95 transition-transform">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                <span>Download</span>
+              </button>
+              <button type="button" onclick="showVaultToast(&#39;Opening GitHub repository...&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform">Open</button>
+            </div>
+          </footer>
+        </article>
+      </section>
+    </main>
+
+    <!-- 5-Tab Floating Bottom Dock -->
+    <nav aria-label="Primary" class="fixed bottom-4 left-4 right-4 z-40 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant shadow-xl">
+        <a href="../home/HomeDashboard.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Home</span>
+        </a>
+        <a href="../directory/MemberDirectory.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Directory</span>
+        </a>
+        <a href="../events/EventsCheckIn.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_scanner</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Events</span>
+        </a>
+        <a href="../study-vault/StudyVault.html" aria-current="page" class="flex flex-col items-center justify-center py-gutter-xs rounded-full bg-primary text-on-primary">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">folder_shared</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Vault</span>
+        </a>
+        <a href="../budget-id/BudgetAndId.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Budget</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Upload File or External URL Modal -->
+  <dialog id="add-link-modal" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-center justify-between mb-gutter-md">
+      <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Upload Study Material</h2>
+      <button type="button" onclick="document.getElementById(&#39;add-link-modal&#39;).close()" aria-label="Close" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+      <input id="vault-new-title" type="text" placeholder="Material title (e.g. Control Systems Notes)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      <select id="vault-new-dept" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+        <option value="EE">EE (Electrical)</option>
+        <option value="BMET">BMET (Biomedical)</option>
+        <option value="Shared">Shared (EE &amp; BMET)</option>
+      </select>
+      <label class="flex flex-col gap-gutter-xs p-gutter-sm rounded-md bg-secondary text-on-secondary border border-secondary-container cursor-pointer">
+        <span class="font-label text-label-md">Direct Upload from Device (PDF / Notes / Image)</span>
+        <input id="vault-file-input" type="file" onchange="previewVaultFile()" class="font-mono text-mono-md">
+        <span id="vault-file-meta" class="font-mono text-mono-md text-on-surface-variant">No file chosen · Zero-bloat preview</span>
+      </label>
+      <input id="vault-new-url" type="url" placeholder="Or paste external URL (https://drive.google.com/...)" class="w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;add-link-modal&#39;).close()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface font-label text-label-lg">Cancel</button>
+      <button type="button" onclick="saveVaultLink()" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">Upload / Save</button>
+    </footer>
+  </dialog>
+
+  <div id="vault-toast" hidden role="status" aria-live="polite" class="fixed top-4 left-4 right-4 max-w-sm mx-auto bg-inverse-surface text-inverse-on-surface rounded-full px-gutter-lg py-gutter-sm shadow-xl flex items-center gap-gutter-sm z-50">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="vault-toast-text" data-design-text-token="label-md" class="font-label text-label-md">Link ready</span>
+  </div>
+
+  <script>
+    function showVaultToast(msg) {
+      const toast = document.getElementById('vault-toast');
+      document.getElementById('vault-toast-text').textContent = msg;
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 3000);
+    }
+
+    function previewVaultFile() {
+      const file = document.getElementById('vault-file-input').files[0];
+      const meta = document.getElementById('vault-file-meta');
+      if (!file) return;
+      const kb = Math.max(1, Math.round(file.size / 1024));
+      meta.textContent = file.name + ' (' + kb + ' KB · Ready)';
+      if (!document.getElementById('vault-new-title').value.trim()) {
+        document.getElementById('vault-new-title').value = file.name.replace(/\.[^.]+$/, '');
+      }
+    }
+
+    function filterVault(dept) {
+      document.querySelectorAll('.vault-card').forEach((card) => {
+        card.hidden = !(dept === 'all' || card.dataset.dept === dept);
+      });
+      document.querySelectorAll('.vault-filter').forEach((btn) => {
+        const active = btn.id === 'vault-filter-' + dept;
+        btn.className = active
+          ? 'vault-filter px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md active:scale-95 transition-transform'
+          : 'vault-filter px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md active:scale-95 transition-transform';
+      });
+    }
+
+    const ebliteSupabase = {
+      url: 'https://uhgwmtahfyjcqlzsstej.supabase.co',
+      key: () => window.EBLITE_SUPABASE_ANON_KEY || localStorage.getItem('eblite_supabase_anon_key') || 'sb_publishable_rZ9bVEmGQZXcg3kDc0jbbw_w7UUjwso',
+      async request(table, method, payload, query) {
+        const k = this.key();
+        if (!k) return null;
+        try {
+          const res = await fetch(this.url + '/rest/v1/' + table + (query || ''), {
+            method: method || 'GET',
+            headers: {
+              apikey: k,
+              Authorization: 'Bearer ' + (localStorage.getItem('eblite_access_token') || k),
+              'Content-Type': 'application/json',
+              Prefer: 'return=representation'
+            },
+            body: payload ? JSON.stringify(payload) : undefined
+          });
+          return res.ok ? await res.json() : null;
+        } catch (e) { return null; }
+      }
+    };
+
+    function saveVaultLink() {
+      const titleInput = document.getElementById('vault-new-title');
+      const deptInput = document.getElementById('vault-new-dept');
+      const urlInput = document.getElementById('vault-new-url');
+      const file = document.getElementById('vault-file-input').files[0];
+      const title = titleInput.value.trim() || (file ? file.name : 'Control Systems Notes');
+      const dept = deptInput.value;
+      const sourceLabel = file ? (file.name + ' (' + Math.max(1, Math.round(file.size / 1024)) + ' KB)') : (urlInput.value.trim() || 'drive.google.com/eblite-notes');
+      ebliteSupabase.request('study_vault', 'POST', { title, department: dept, resource_url: sourceLabel, source_type: file ? 'file' : 'url' });
+      const card = document.createElement('article');
+      card.dataset.dept = dept;
+      card.className = 'vault-card bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up';
+      card.innerHTML = '<header class="flex items-start justify-between gap-gutter-sm"><div><h2 class="font-title text-title-md">' + title.replace(/</g, '&lt;') + '</h2><p class="font-label text-label-md text-on-surface-variant">' + dept + ' · ' + (file ? 'Uploaded File' : 'External URL') + '</p></div><span class="material-symbols-outlined text-headline-md" aria-hidden="true">description</span></header><footer class="flex items-center justify-between gap-gutter-xs pt-gutter-xs"><span class="font-mono text-mono-md text-on-surface-variant">' + sourceLabel.replace(/</g, '&lt;') + '</span><button type="button" onclick="showVaultToast(\'Downloading ' + title.replace(/'/g, '') + '...\')" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span><span>Download</span></button></footer>';
+      document.getElementById('vault-list').prepend(card);
+      document.getElementById('vault-filter-all').textContent = 'All (' + document.querySelectorAll('.vault-card').length + ')';
+      titleInput.value = '';
+      urlInput.value = '';
+      document.getElementById('vault-file-input').value = '';
+      document.getElementById('vault-file-meta').textContent = 'No file chosen · Zero-bloat preview';
+      document.getElementById('add-link-modal').close();
+      showVaultToast('Saved to Study Vault');
+    }
+
+    (function hydrateVaultFromSupabase() {
+      ebliteSupabase.request('study_vault', 'GET', null, '?select=*&order=created_at.desc').then((rows) => {
+        if (Array.isArray(rows) && rows.length) {
+          localStorage.setItem('eblite_vault_cache', JSON.stringify(rows));
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

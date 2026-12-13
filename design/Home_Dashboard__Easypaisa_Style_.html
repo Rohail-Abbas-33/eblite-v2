@@ -1,0 +1,486 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EBLITE Society — Home Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f11dded9d81d99cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-grey': '#E5E7EB',
+        'vibrant-yellow': '#FACC15',
+        'active-amber': '#EAB308',
+        'soft-yellow': '#FEF9C3',
+        'lavender-soft': '#EDE9FE',
+        'lavender-accent': '#DDD6FE',
+        'peach-soft': '#FFEDD5',
+        'peach-accent': '#FDBA74',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'primary': '#FACC15',
+        'on-primary': '#231B00',
+        'primary-container': '#FEF9C3',
+        'on-primary-container': '#3C2F00',
+        'secondary': '#EDE9FE',
+        'on-secondary': '#1B1735',
+        'secondary-container': '#DDD6FE',
+        'on-secondary-container': '#302C4B',
+        'tertiary': '#FFEDD5',
+        'on-tertiary': '#2C1600',
+        'tertiary-container': '#FDBA74',
+        'on-tertiary-container': '#492900',
+        'surface': '#E5E7EB',
+        'on-surface': '#191C1F',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF1F5',
+        'surface-container': '#E0E2E6',
+        'surface-container-high': '#C4C7CA',
+        'on-surface-variant': '#44474A',
+        'outline': '#74777B',
+        'outline-variant': '#C4C7CA',
+        'inverse-surface': '#191C1F',
+        'inverse-on-surface': '#EFF1F5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes ecgPulse {
+      0% { stroke-dashoffset: 120; }
+      50% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -120; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 0.45; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes springIn {
+      0% { opacity: 0; transform: scale(0.94) translateY(8px); }
+      70% { opacity: 1; transform: scale(1.01) translateY(-1px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .ecg-trace { stroke-dasharray: 120; animation: ecgPulse 2.4s linear infinite; }
+    .circuit-node { animation: nodeGlow 1.8s ease-in-out infinite; }
+    .animate-fade-up { animation: fadeUp 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+    .delay-1 { animation-delay: 60ms; }
+    .delay-2 { animation-delay: 120ms; }
+    .delay-3 { animation-delay: 180ms; }
+    dialog[open] { animation: springIn 260ms cubic-bezier(0.2, 0, 0, 1) both; }
+    @media (prefers-reduced-motion: reduce) {
+      .ecg-trace, .circuit-node, .animate-fade-up, dialog[open] { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col">
+
+    <!-- Easypaisa-Style Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-xl bg-inverse-surface text-inverse-on-surface rounded-b-xl flex flex-col gap-gutter-md shadow-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Animated EBLITE SVG Logo -->
+          <div class="w-10 h-10 rounded-lg bg-surface-container-lowest/10 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 48 48" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M25 8L17 22H24L21 34L31 19H24L25 8Z" fill="#FACC15" fill-opacity="0.25" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"></path>
+              <path class="ecg-trace" d="M6 28H14L17 21L21 35L25 18L29 30L32 26H42" stroke="#DDD6FE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle class="circuit-node" cx="10" cy="12" r="2.2" fill="#FACC15" style="transform-box: fill-box; transform-origin: center;"></circle>
+              <circle class="circuit-node" cx="38" cy="36" r="2.2" fill="#FDBA74" style="transform-box: fill-box; transform-origin: center; animation-delay: 0.9s;"></circle>
+            </svg>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-inverse-on-surface">EBLITE SOCIETY</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-primary">UAJK · EE &amp; BMET</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" onclick="openQrModal()" aria-label="Open QR Entry Pass" class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm active:scale-95 transition-transform duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+          </button>
+          <a href="../auth/AuthPortal.html" aria-label="Switch account" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">President</a>
+          <button type="button" onclick="logoutHomeUser()" aria-label="Logout" title="Logout" class="w-9 h-9 rounded-full bg-surface-container-lowest/15 text-inverse-on-surface flex items-center justify-center active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Member Balance / Points Hero Strip -->
+      <div class="flex items-end justify-between gap-gutter-md">
+        <div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-outline-variant">Hamza Tariq · <span class="font-mono">2024-EE-042</span></p>
+          <div class="flex items-baseline gap-gutter-sm mt-gutter-xs">
+            <span id="hero-points" data-points="140" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile tabular-nums text-primary">140 pts</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-inverse-on-surface">Active Member</span>
+          </div>
+        </div>
+        <button type="button" onclick="openQrModal()" class="px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs shadow-sm active:scale-95 transition-transform duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_scanner</span>
+          <span data-design-text-token="label-md">QR Pass</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="px-page-margin pb-28 flex flex-col gap-gutter-lg -mt-4">
+
+      <!-- Floating Easypaisa-Style Quick-Action Tiles -->
+      <section aria-label="Quick actions" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-md shadow-lg grid grid-cols-4 gap-gutter-sm animate-fade-up">
+        <button type="button" onclick="openQrModal()" class="flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-lg bg-primary-container text-on-primary-container hover:bg-primary hover:-translate-y-0.5 active:scale-95 transition-all duration-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">qr_code_2</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-center">QR Pass</span>
+        </button>
+
+        <a href="../directory/MemberDirectory.html" class="flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container hover:-translate-y-0.5 active:scale-95 transition-all duration-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">groups</span>
+          <span id="home-dir-label" data-design-text-token="label-md" class="font-label text-label-md text-center">Members (5)</span>
+        </a>
+
+        <a href="../study-vault/StudyVault.html" class="flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-lg bg-tertiary text-on-tertiary hover:bg-tertiary-container hover:-translate-y-0.5 active:scale-95 transition-all duration-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">folder_shared</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-center">Study Links</span>
+        </a>
+
+        <a href="../budget-id/BudgetAndId.html" class="flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container hover:-translate-y-0.5 active:scale-95 transition-all duration-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-center">Budget</span>
+        </a>
+      </section>
+
+      <!-- Dismissible Spotlight Popup ("Got it") -->
+      <section id="spotlight-card" aria-label="Executive spotlight" class="bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+            </span>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md">Robotics &amp; ECG Lab Expo</h2>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Today · 2:00 PM · UAJK Main Hall</p>
+            </div>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-mono text-mono-md">+20 pts</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">Show your instant QR Entry Pass at the Electrical Block gate for automatic attendance and society points.</p>
+        <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="openQrModal()" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md">Show QR Pass</button>
+          <button type="button" onclick="dismissSpotlight()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md">Got it</button>
+        </div>
+      </section>
+
+      <!-- Digital Member ID Preview Card (Soft Yellow Contrast) -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-primary-container text-on-primary-container border border-primary rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <label for="home-avatar-input" class="relative w-11 h-11 rounded-full bg-inverse-surface text-primary font-headline text-title-md flex items-center justify-center shrink-0 cursor-pointer overflow-hidden border-2 border-primary" title="Update Profile Picture">
+              <span id="home-avatar-initials">HT</span>
+              <img id="home-avatar-img" alt="Profile picture" hidden class="w-full h-full object-cover">
+              <span class="absolute -bottom-0.5 -right-0.5 w-4 h-4 rounded-full bg-primary text-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">photo_camera</span>
+              </span>
+              <input id="home-avatar-input" type="file" accept="image/*" onchange="updateHomeAvatar(this)" class="sr-only">
+            </label>
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Digital Member ID</h2>
+              <p data-design-text-token="label-md" class="font-label text-label-md">Electrical Engineering · Batch 2024</p>
+            </div>
+          </div>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary">2024-EE-042</span>
+        </header>
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md">Supreme Authority · President</span>
+          </div>
+          <a href="../budget-id/BudgetAndId.html" class="font-label text-label-md underline">ID &amp; Account</a>
+        </div>
+      </article>
+
+      <!-- Executive Quick Role Assignment & Supervisor Remarks Row -->
+      <section class="grid grid-cols-1 gap-gutter-md">
+        <!-- Soft Peach Card: Pending Role Assignment -->
+        <article class="bg-tertiary text-on-tertiary border border-tertiary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-sm animate-fade-up">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Executive Role Assignment</h2>
+            <span id="role-assign-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md">President / VP</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md">Assign Ayesha Tariq (<span class="font-mono">2024-BMET-018</span>) as BMET Lab Coordinator.</p>
+          <div class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+            <button id="role-assign-btn" type="button" onclick="openRoleModal(&#39;Ayesha Tariq&#39;, &#39;2024-BMET-018&#39;, &#39;BMET Lab Coordinator&#39;)" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md shadow-sm active:scale-95 transition-transform">Assign Office</button>
+          </div>
+        </article>
+
+        <!-- Supervisor Remarks Card -->
+        <article class="bg-secondary text-on-secondary border border-secondary-container rounded-xl p-gutter-lg flex flex-col gap-gutter-xs animate-fade-up">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Supervisor Official Remark</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">Dr. Kamran · UAJK</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">&#34;All Study Vault resources must remain external Drive links to keep society cloud storage at zero bloat.&#34;</p>
+        </article>
+      </section>
+    </main>
+
+    <!-- 5-Tab Floating Bottom Dock (Shared Verbatim Across Sibling Destinations) -->
+    <nav aria-label="Primary" class="fixed bottom-4 left-4 right-4 z-40 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant shadow-xl">
+        <a href="../home/HomeDashboard.html" aria-current="page" class="flex flex-col items-center justify-center py-gutter-xs rounded-full bg-primary text-on-primary">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Home</span>
+        </a>
+        <a href="../directory/MemberDirectory.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Directory</span>
+        </a>
+        <a href="../events/EventsCheckIn.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_scanner</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Events</span>
+        </a>
+        <a href="../study-vault/StudyVault.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_shared</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Vault</span>
+        </a>
+        <a href="../budget-id/BudgetAndId.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Budget</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Instant QR Entry Pass Modal -->
+  <dialog id="qr-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="qr-modal-title" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-sm mb-gutter-md">
+      <div>
+        <h2 id="qr-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg">Instant QR Entry Pass</h2>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Hamza Tariq · 2024-EE-042</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;qr-modal&#39;).close()" aria-label="Close dialog" class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="bg-primary-container border border-primary rounded-xl p-gutter-lg flex flex-col items-center gap-gutter-sm mb-gutter-md">
+      <div class="flex items-center gap-gutter-xs">
+        <div class="w-7 h-7 rounded-md bg-inverse-surface flex items-center justify-center" aria-hidden="true">
+          <svg viewBox="0 0 48 48" class="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 8L17 22H24L21 34L31 19H24L25 8Z" fill="#FACC15" fill-opacity="0.25" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"></path>
+            <path class="ecg-trace" d="M6 28H14L17 21L21 35L25 18L29 30L32 26H42" stroke="#DDD6FE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-primary-container">EBLITE · EE &amp; BMET PASS</span>
+      </div>
+      <!-- Crisp Inline Vector QR Matrix -->
+      <svg viewBox="0 0 120 120" class="w-36 h-36 bg-surface-container-lowest p-2 rounded-lg border border-outline-variant" role="img" aria-label="QR Code for 2024-EE-042">
+        <rect x="8" y="8" width="28" height="28" fill="#191C1F"></rect><rect x="14" y="14" width="16" height="16" fill="#FFFFFF"></rect><rect x="18" y="18" width="8" height="8" fill="#191C1F"></rect>
+        <rect x="84" y="8" width="28" height="28" fill="#191C1F"></rect><rect x="90" y="14" width="16" height="16" fill="#FFFFFF"></rect><rect x="94" y="18" width="8" height="8" fill="#191C1F"></rect>
+        <rect x="8" y="84" width="28" height="28" fill="#191C1F"></rect><rect x="14" y="90" width="16" height="16" fill="#FFFFFF"></rect><rect x="18" y="94" width="8" height="8" fill="#191C1F"></rect>
+        <rect x="44" y="12" width="8" height="8" fill="#191C1F"></rect><rect x="60" y="12" width="12" height="8" fill="#191C1F"></rect><rect x="48" y="28" width="16" height="8" fill="#191C1F"></rect>
+        <rect x="12" y="48" width="12" height="8" fill="#191C1F"></rect><rect x="32" y="44" width="16" height="16" fill="#191C1F"></rect><rect x="56" y="48" width="12" height="12" fill="#191C1F"></rect>
+        <rect x="76" y="44" width="12" height="8" fill="#191C1F"></rect><rect x="96" y="48" width="16" height="12" fill="#191C1F"></rect><rect x="44" y="68" width="12" height="12" fill="#191C1F"></rect>
+        <rect x="64" y="68" width="16" height="8" fill="#191C1F"></rect><rect x="88" y="68" width="20" height="12" fill="#191C1F"></rect><rect x="44" y="92" width="20" height="12" fill="#191C1F"></rect>
+        <rect x="72" y="88" width="12" height="16" fill="#191C1F"></rect><rect x="92" y="92" width="16" height="16" fill="#191C1F"></rect>
+      </svg>
+      <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-primary-container">EBLITE-UAJK-2024-EE-042</span>
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="simulateGateScan()" class="w-full py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg active:scale-95 transition-transform">Simulate Gate Scan (+20 pts)</button>
+    </footer>
+  </dialog>
+
+  <!-- Role Assignment Confirmation Modal -->
+  <dialog id="role-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" aria-labelledby="role-modal-title" class="rounded-xl bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg shadow-xl max-w-sm w-full backdrop:bg-inverse-surface/60">
+    <header class="mb-gutter-sm">
+      <h2 id="role-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg">Confirm Role Assignment</h2>
+    </header>
+    <p id="role-modal-desc" data-design-text-token="body-md" class="font-body text-body-md mb-gutter-lg">Assign Ayesha Tariq (2024-BMET-018) as BMET Lab Coordinator?</p>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;role-modal&#39;).close()" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface font-label text-label-lg">Cancel</button>
+      <button type="button" onclick="confirmRoleAssignment()" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">Confirm Office</button>
+    </footer>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div id="home-toast" hidden role="status" aria-live="polite" class="fixed top-4 left-4 right-4 max-w-sm mx-auto bg-inverse-surface text-inverse-on-surface rounded-full px-gutter-lg py-gutter-sm shadow-xl flex items-center gap-gutter-sm z-50">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="home-toast-text" data-design-text-token="label-md" class="font-label text-label-md">Action completed</span>
+  </div>
+
+  <script>
+    function showToast(msg) {
+      const toast = document.getElementById('home-toast');
+      document.getElementById('home-toast-text').textContent = msg;
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 3200);
+    }
+    function dismissSpotlight() {
+      document.getElementById('spotlight-card').hidden = true;
+      showToast('Spotlight dismissed');
+    }
+    function openQrModal() {
+      document.getElementById('qr-modal').showModal();
+    }
+    function simulateGateScan() {
+      document.getElementById('qr-modal').close();
+      const ptsEl = document.getElementById('hero-points');
+      const nextPts = (parseInt(ptsEl.dataset.points, 10) || 140) + 20;
+      ptsEl.dataset.points = String(nextPts);
+      ptsEl.textContent = nextPts + ' pts';
+      showToast('QR Pass verified (+20 pts added)');
+    }
+    function openRoleModal(name, roll, office) {
+      document.getElementById('role-modal-desc').textContent = 'Assign ' + name + ' (' + roll + ') as ' + office + '?';
+      document.getElementById('role-modal').showModal();
+    }
+    function confirmRoleAssignment() {
+      document.getElementById('role-modal').close();
+      const badge = document.getElementById('role-assign-badge');
+      const btn = document.getElementById('role-assign-btn');
+      if (badge) badge.textContent = 'Assigned ✓';
+      if (btn) {
+        btn.textContent = 'Assigned';
+        btn.className = 'px-gutter-lg py-gutter-sm rounded-full bg-inverse-surface text-primary font-label text-label-md shadow-sm';
+      }
+      showToast('Office assigned & synced to Supabase');
+    }
+    function updateHomeAvatar(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const url = e.target.result;
+        const img = document.getElementById('home-avatar-img');
+        img.src = url;
+        img.hidden = false;
+        document.getElementById('home-avatar-initials').hidden = true;
+        localStorage.setItem('eblite_my_avatar', url);
+        showToast('Profile picture updated');
+      };
+      reader.readAsDataURL(file);
+    }
+    function logoutHomeUser() {
+      localStorage.removeItem('eblite_access_token');
+      showToast('Logged out · Returning to Sign In...');
+      setTimeout(() => { window.location.href = '../auth/AuthPortal.html'; }, 900);
+    }
+    const ebliteSupabase = {
+      url: 'https://uhgwmtahfyjcqlzsstej.supabase.co',
+      key: () => window.EBLITE_SUPABASE_ANON_KEY || localStorage.getItem('eblite_supabase_anon_key') || 'sb_publishable_rZ9bVEmGQZXcg3kDc0jbbw_w7UUjwso',
+      async request(table, method, payload, query) {
+        const k = this.key();
+        if (!k) return null;
+        try {
+          const res = await fetch(this.url + '/rest/v1/' + table + (query || ''), {
+            method: method || 'GET',
+            headers: {
+              apikey: k,
+              Authorization: 'Bearer ' + (localStorage.getItem('eblite_access_token') || k),
+              'Content-Type': 'application/json',
+              Prefer: 'return=representation'
+            },
+            body: payload ? JSON.stringify(payload) : undefined
+          });
+          return res.ok ? await res.json() : null;
+        } catch (e) { return null; }
+      }
+    };
+
+    (function hydrateHomeAvatar() {
+      const saved = localStorage.getItem('eblite_my_avatar');
+      if (saved) {
+        const img = document.getElementById('home-avatar-img');
+        img.src = saved;
+        img.hidden = false;
+        document.getElementById('home-avatar-initials').hidden = true;
+      }
+      try {
+        const users = JSON.parse(localStorage.getItem('eblite_registered_users') || 'null');
+        const label = document.getElementById('home-dir-label');
+        if (label && Array.isArray(users) && users.length) {
+          label.textContent = 'Members (' + users.length + ')';
+        }
+      } catch (e) {}
+      ebliteSupabase.request('profiles', 'GET', null, '?select=id').then((rows) => {
+        const label = document.getElementById('home-dir-label');
+        if (label && Array.isArray(rows) && rows.length) {
+          label.textContent = 'Members (' + rows.length + ')';
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
